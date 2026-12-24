@@ -1,0 +1,11 @@
+exp,pkg,base_elf,obf_elf,base_funcs,obf_funcs,matched,similarity_pct,confidence_pct,control_similarity_pct,control_confidence_pct,ida_sec,bindiff_sec
+v4,sqlite,work/sqlite-O0-base/sqlite-src-3530400/sqlite3,work/sqlite-O0-v4/sqlite-src-3530400/sqlite3,3508,2800,2428,41.3532,77.2526,99.2636,99.2636,64.7,3.9
+v4,lua,work/lua-O0-base/lua-5.4.0/src/lua,work/lua-O0-v4/lua-5.4.0/src/lua,1239,1294,1068,20.7975,48.549,99.1515,99.1515,13.4,0.7
+v4,coreutils,work/coreutils-O0-base/coreutils-8.32/src/ls,work/coreutils-O0-v4/coreutils-8.32/src/ls,652,690,568,50.7085,91.4197,99.041,99.041,7.2,0.4
+v4,binutils,work/binutils-O0-base/binutils-2.30/b/binutils/objdump,work/binutils-O0-v4/binutils-2.30/b/binutils/objdump,2949,3242,2279,42.4758,83.3233,99.2065,99.2065,73.0,3.6
+v4,curl,work/curl-O0-base/curl-8.15.0/src/curl,work/curl-O0-v4/curl-8.15.0/src/curl,2401,2503,1937,30.1323,62.7293,99.2156,99.2156,40.3,3.9
+v4,libxml2,work/libxml2-O0-base/libxml2-2.9.12/xmllint,work/libxml2-O0-v4/libxml2-2.9.12/xmllint,3139,3414,2341,33.5262,72.0769,99.2197,99.2197,76.2,5.2
+v4,libpng,work/libpng-O0-base/libpng-1.6.39/pngtest,work/libpng-O0-v4/libpng-1.6.39/pngtest,603,749,464,31.8241,74.0721,99.2512,99.2512,10.2,0.6
+v4,tcpdump,work/tcpdump-O0-base/tcpdump-4.99.5/tcpdump,work/tcpdump-O0-v4/tcpdump-4.99.5/tcpdump,2511,2045,1853,53.6289,92.0758,99.2508,99.2508,70.6,2.5
+v4,openssl,work/openssl-O0-base/openssl-1.1.1/apps/openssl,work/openssl-O0-v4/openssl-1.1.1/apps/openssl,10179,12061,9035,35.0639,72.5042,99.1343,99.1343,145.1,11.0
+v4,leveldb,work/leveldb-O0-base/leveldb-driver,work/leveldb-O0-v4/leveldb-driver,2239,3484,1895,10.7745,34.3166,98.8233,98.8233,19.2,0.9

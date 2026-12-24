@@ -1,0 +1,13 @@
+{
+  "network_type": "Attention_Mean",
+  "embedding_size": 64,
+  "max_lv": 2,
+  "T_iterations": 2,
+  "max_instructions": 150,
+  "max_nodes": 150,
+  "learning_rate": 0.001,
+  "l2_reg_lambda": 0.0,
+  "seed": 2,
+  "batch_size": 32,
+  "epochs": 8
+}

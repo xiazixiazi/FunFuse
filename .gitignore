@@ -1,0 +1,17 @@
+build/
+*.bc
+*.o
+__pycache__/
+attacks/results/
+attacks/work/
+results/
+work/
+bench_inputs/
+dataset_src/
+experiments/baselines/ollvm/prev_bindiff/
+experiments/baselines/ollvm/bindiff/
+experiments/baselines/tigress/exp_result_*/
+experiments/baselines/tigress/pkg_pipeline.log
+experiments/baselines/khaos/work_khaos/
+experiments/baselines/khaos/results_khaos/
+tools/

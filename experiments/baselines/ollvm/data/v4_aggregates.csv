@@ -1,0 +1,5 @@
+variant,text_ratio_o_mean,runtime_geomean_of_pkgs,runtime_arithmetic_ref,runtime_pkg_median,bindiff_mean_pct,bindiff_range
+sub,1.052,1.026,1.029,0.995,97.87,94.2-98.8
+bcf,1.447,1.057,1.06,1.021,70.16,54.8-77.7
+fla,1.795,5.451,15.24,5.904,36.1,24.5-51.3
+ollvm,2.398,6.544,20.216,11.034,30.9,20.4-45.5

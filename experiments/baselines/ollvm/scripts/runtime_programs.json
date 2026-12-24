@@ -1,0 +1,240 @@
+{
+  "coreutils": {
+    "programs": [
+      {
+        "name": "sha256sum",
+        "exe_rel": "src/sha256sum",
+        "args": [
+          "{inputs}/random_10M.bin"
+        ]
+      },
+      {
+        "name": "md5sum",
+        "exe_rel": "src/md5sum",
+        "args": [
+          "{inputs}/random_10M.bin"
+        ]
+      },
+      {
+        "name": "sort",
+        "exe_rel": "src/sort",
+        "args": [
+          "-n",
+          "{inputs}/lines_200k.txt"
+        ]
+      },
+      {
+        "name": "wc",
+        "exe_rel": "src/wc",
+        "args": [
+          "-l",
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "tr",
+        "exe_rel": "src/tr",
+        "args": [
+          "a-z",
+          "A-Z"
+        ],
+        "stdin": "{inputs}/big.txt"
+      },
+      {
+        "name": "od",
+        "exe_rel": "src/od",
+        "args": [
+          "-An",
+          "-x",
+          "-N",
+          "2000000",
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "factor",
+        "exe_rel": "src/factor",
+        "args": [
+          "{inputs}/primes.txt"
+        ]
+      },
+      {
+        "name": "seq",
+        "exe_rel": "src/seq",
+        "args": [
+          "1",
+          "500000"
+        ]
+      },
+      {
+        "name": "csplit",
+        "exe_rel": "src/csplit",
+        "args": [
+          "-s",
+          "-f",
+          "cs_",
+          "{inputs}/big.txt",
+          "500000"
+        ],
+        "scratch": true
+      },
+      {
+        "name": "cut",
+        "exe_rel": "src/cut",
+        "args": [
+          "-c1-60",
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "fold",
+        "exe_rel": "src/fold",
+        "args": [
+          "-w80",
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "nl",
+        "exe_rel": "src/nl",
+        "args": [
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "tac",
+        "exe_rel": "src/tac",
+        "args": [
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "sum",
+        "exe_rel": "src/sum",
+        "args": [
+          "{inputs}/big.txt"
+        ]
+      },
+      {
+        "name": "paste",
+        "exe_rel": "src/paste",
+        "args": [
+          "{inputs}/big.txt",
+          "{inputs}/big.txt"
+        ]
+      }
+    ]
+  },
+  "lua": {
+    "programs": [
+      {
+        "name": "lua",
+        "exe_rel": "src/lua",
+        "args": [
+          "{inputs}/fib_small.lua"
+        ]
+      }
+    ]
+  },
+  "libxml2": {
+    "programs": [
+      {
+        "name": "xmllint",
+        "exe_rel": "xmllint",
+        "args": [
+          "--noout",
+          "{inputs}/big2.xml"
+        ]
+      }
+    ]
+  },
+  "libpng": {
+    "programs": [
+      {
+        "name": "pngtest",
+        "exe_rel": "pngtest",
+        "args": [
+          "{inputs}/test.png"
+        ],
+        "scratch": true
+      }
+    ]
+  },
+  "curl": {
+    "programs": [
+      {
+        "name": "curl",
+        "exe_rel": "src/curl",
+        "args": [
+          "-s",
+          "file://{inputs}/big.txt",
+          "-o",
+          "/dev/null"
+        ]
+      }
+    ]
+  },
+  "openssl": {
+    "programs": [
+      {
+        "name": "openssl-dgst",
+        "exe_rel": "apps/openssl",
+        "args": [
+          "dgst",
+          "-sha256",
+          "{inputs}/random_10M.bin"
+        ]
+      }
+    ]
+  },
+  "sqlite": {
+    "programs": [
+      {
+        "name": "sqlite3",
+        "exe_rel": "sqlite3",
+        "args": [
+          ":memory:"
+        ],
+        "stdin": "{inputs}/bench_small.sql"
+      }
+    ]
+  },
+  "binutils": {
+    "programs": [
+      {
+        "name": "objdump",
+        "exe_rel": "binutils/objdump",
+        "args": [
+          "-d",
+          "{inputs}/disasm_target_mid.elf"
+        ]
+      }
+    ]
+  },
+  "leveldb": {
+    "programs": [
+      {
+        "name": "leveldb-driver",
+        "exe_rel": "leveldb-driver",
+        "args": [
+          "--n=5000"
+        ],
+        "scratch": true
+      }
+    ]
+  },
+  "tcpdump": {
+    "programs": [
+      {
+        "name": "tcpdump",
+        "exe_rel": "tcpdump",
+        "args": [
+          "-n",
+          "-q",
+          "-r",
+          "{inputs}/zmtp1.pcap"
+        ]
+      }
+    ]
+  }
+}

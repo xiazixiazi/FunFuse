@@ -1,0 +1,13 @@
+numpy
+scipy
+networkx
+torch
+transformers
+tensorflow-cpu
+r2pipe
+pyelftools
+click
+tqdm
+scikit-learn
+matplotlib
+pandas

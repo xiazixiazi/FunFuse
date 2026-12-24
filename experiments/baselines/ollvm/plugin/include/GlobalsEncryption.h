@@ -1,0 +1,112 @@
+#ifndef _GLOBALSENVRYPTION_H_
+#define _GLOBALSENVRYPTION_H_
+
+#include "llvm/IR/PassManager.h"
+#include "llvm/Pass.h"
+#include "llvm/IR/Module.h"
+#include "llvm/IR/Function.h"
+#include "llvm/IR/BasicBlock.h"
+#include "llvm/IR/Instructions.h"
+#include "llvm/IR/InstrTypes.h"
+#include "llvm/IR/Constants.h"
+#include "llvm/IR/Type.h"
+#include "llvm/ADT/Statistic.h"
+#include "llvm/IR/GlobalValue.h"
+#include "llvm/IR/LLVMContext.h"
+#include "llvm/Transforms/Utils/Cloning.h"
+#include "llvm/Transforms/Utils/BasicBlockUtils.h"
+#include "llvm/CodeGen/ISDOpcodes.h"
+#include "llvm/Support/raw_ostream.h"
+#include "llvm/Support/Debug.h"
+#include "llvm/Support/CommandLine.h"
+#include "llvm/Transforms/IPO.h"
+#include "llvm/IR/CFG.h"
+#include "llvm/IR/IRBuilder.h"
+#include "llvm/Passes/PassBuilder.h"
+#include "llvm/Transforms/Utils/GlobalStatus.h"
+#include "llvm/IR/InstIterator.h"
+#include "llvm/IR/Value.h"
+#include "llvm/Support/TargetSelect.h"
+#include "llvm/Transforms/IPO/PassManagerBuilder.h"
+#include "llvm/Support/FormatVariadic.h"
+#include "llvm/Support/SHA1.h"
+#include "llvm/Transforms/Utils/ModuleUtils.h"
+
+#include "CryptoUtils.h"
+
+#include "Utils.h"
+#include <list>
+#include <map>
+#include <set>
+#include <iostream>
+#include <algorithm>
+#include <iomanip>
+#include <sstream>
+#include <vector>
+
+using namespace std;
+using namespace llvm;
+
+class GlobalsEncryption : public llvm::PassInfoMixin<GlobalsEncryption>
+{
+public:
+    bool flag;
+    string strObfConfigFile;
+    int fun_per;                 // not used in this pass but kept for consistency
+    int global_variable_per;
+    bool log_flag;
+    bool enable_flag;
+    string strLog = "";
+
+    struct CSPEntry {
+        CSPEntry() : ID(0), Offset(0), DecGV(nullptr), DecStatus(nullptr), DecFunc(nullptr) {}
+        unsigned ID;
+        unsigned Offset;
+        GlobalVariable* DecGV;
+        GlobalVariable* DecStatus;
+        std::vector<uint8_t> Data;
+        std::vector<uint8_t> EncKey;
+        Function* DecFunc;
+    };
+
+    struct CSUser {
+        CSUser(Type* ETy, GlobalVariable* User, GlobalVariable* NewGV)
+            : Ty(ETy), GV(User), DecGV(NewGV), DecStatus(nullptr), InitFunc(nullptr) {}
+        Type* Ty;
+        GlobalVariable* GV;
+        GlobalVariable* DecGV;
+        GlobalVariable* DecStatus;
+        Function* InitFunc;
+    };
+
+    CryptoUtils RandomEngine;
+    std::vector<CSPEntry*> ConstantStringPool;
+    std::map<GlobalVariable*, CSPEntry*> CSPEntryMap;
+    std::map<GlobalVariable*, CSUser*> CSUserMap;
+    GlobalVariable* EncryptedStringTable;
+    std::set<GlobalVariable*> MaybeDeadGlobalVars;
+
+    map<Function*, GlobalVariable*> encstatus;
+
+    // Constructor that reads configuration from JSON
+    GlobalsEncryption(){}
+
+    // New PM entry point
+    llvm::PreservedAnalyses run(llvm::Module& M, llvm::ModuleAnalysisManager& AM);
+
+    // Helper methods (unchanged)
+    bool process(Module& M);
+    void collectConstantStringUser(GlobalVariable* CString, std::set<GlobalVariable*>& Users);
+    bool isValidToEncrypt(GlobalVariable* GV);
+    bool processConstantStringUse(Function* F);
+    void deleteUnusedGlobalVariable();
+    Function* buildDecryptFunction(Module* M, const CSPEntry* Entry);
+    Function* buildInitFunction(Module* M, const CSUser* User);
+    void getRandomBytes(std::vector<uint8_t>& Bytes, uint32_t MinSize, uint32_t MaxSize);
+    void lowerGlobalConstant(Constant* CV, IRBuilder<>& IRB, Value* Ptr, Type* Ty);
+    void lowerGlobalConstantStruct(ConstantStruct* CS, IRBuilder<>& IRB, Value* Ptr, Type* Ty);
+    void lowerGlobalConstantArray(ConstantArray* CA, IRBuilder<>& IRB, Value* Ptr, Type* Ty);
+    static bool isRequired() { return true; }
+};
+
+#endif

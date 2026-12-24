@@ -1,0 +1,12 @@
+metric,khaos_fus,funfuse,unit,direction
+bindiff_similarity,0.723,0.350,score,lower
+runtime_ratio,1.060,1.037,ratio,lower
+text_cer,1.312,1.213,ratio,lower
+unit_size_cost_c_b,1.126,0.328,ratio,lower
+unit_runtime_cost_c_t,0.218,0.057,ratio,lower
+mrr_pool_1000,0.098,0.090,score,lower
+recall_at_1_pool_1000,0.024,0.018,score,lower
+cfg_recovery_median_csa,0.823,0.652,score,lower
+parameter_reduction,23.3,32.29,percent,higher
+local_variable_reduction,,10.36,percent,higher
+variadic_functions,no,yes,,

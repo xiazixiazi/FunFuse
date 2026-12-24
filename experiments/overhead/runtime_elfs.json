@@ -1,0 +1,56 @@
+{
+  "sqlite": {
+    "exe_rel": "sqlite-src-3530400/sqlite3",
+    "args": [":memory:"],
+    "stdin": "{inputs}/bench.sql",
+    "n": 30
+  },
+  "lua": {
+    "exe_rel": "lua-5.4.0/src/lua",
+    "args": ["{inputs}/loop.lua"],
+    "n": 30
+  },
+  "coreutils": {
+    "exe_rel": "coreutils-8.32/src/ls",
+    "args": ["-lR", "/usr/include"],
+    "n": 30
+  },
+  "binutils": {
+    "exe_rel": "binutils-2.30/b/binutils/objdump",
+    "args": ["-d", "/bin/true"],
+    "n": 100
+  },
+  "curl": {
+    "exe_rel": "curl-8.15.0/src/curl",
+    "args": ["-s", "file://{inputs}/big.txt", "-o", "/dev/null"],
+    "n": 100
+  },
+  "libxml2": {
+    "exe_rel": "libxml2-2.9.12/xmllint",
+    "args": ["--noout", "{inputs}/big.xml"],
+    "n": 30
+  },
+  "libpng": {
+    "exe_rel": "libpng-1.6.39/pngtest",
+    "args": ["{inputs}/test.png"],
+    "scratch": true,
+    "n": 30
+  },
+  "tcpdump": {
+    "exe_rel": "tcpdump-4.99.5/tcpdump",
+    "args": ["-n", "-q", "-r", "{inputs}/zmtp1.pcap"],
+    "n": 100
+  },
+  "openssl": {
+    "exe_rel": "openssl-1.1.1/apps/openssl",
+    "args": ["dgst", "-sha256", "{inputs}/random_10M.bin"],
+    "n": 30
+  },
+  "leveldb": {
+    "exe_rel": "leveldb-driver",
+    "args": ["--n=5000"],
+    "scratch": true,
+    "leveldb_clean": true,
+    "n": 30
+  }
+}

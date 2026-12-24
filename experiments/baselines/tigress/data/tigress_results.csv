@@ -1,0 +1,4 @@
+variant,text_cer,runtime_ratio,bindiff_pct,c_b,c_t
+Flatten,2.288,1.262,60.2,3.236,0.658
+Opaque,1.495,1.026,79.2,2.380,0.125
+Flatten+Opaque,2.489,1.304,57.9,3.537,0.722

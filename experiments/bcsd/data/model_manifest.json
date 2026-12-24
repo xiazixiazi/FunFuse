@@ -1,0 +1,94 @@
+{
+  "description": "BCSD models used in the evaluation (Section 5.3, Tables 9-10). Model directories are resolved from $BCSD_MODELS_DIR/<model> or $BCSD_<MODEL>_DIR. Third-party weights are not redistributed here: use the official URLs below. For the models without an official pretrained release (GraphEmb, ProTST, ORCAS) the repository includes the necessary wrapper/training scripts, and for GraphEmb/ORCAS the trained weights; see models/README.md. Run scripts/check_models.py to verify.",
+  "models": {
+    "clap": {
+      "embedding_dim": 768,
+      "wrapper": "obj_2_vec_clap.py -> clap_get_embed(obj_file)",
+      "disassembler": "ida",
+      "python": ["torch", "transformers"],
+      "expected_files": ["obj_2_vec_clap.py", "scripts/process_asm.py", "model/asm/"],
+      "official_code": "https://github.com/Hustcw/CLAP",
+      "weights_source": "official Hugging Face models hustcw/clap-asm (assembly encoder) and hustcw/clap-text; place the asm model under model/asm/",
+      "provided_artifacts": ["models/clap/obj_2_vec_clap.py", "models/clap/scripts/process_asm.py"],
+      "reference": "Wang et al., CLAP (2024)"
+    },
+    "jtrans": {
+      "embedding_dim": 768,
+      "wrapper": "obj_2_vec_jtrans.py -> jtrans_get_embed(obj_file)",
+      "disassembler": "ida",
+      "python": ["torch", "transformers"],
+      "expected_files": ["obj_2_vec_jtrans.py", "data.py", "datautils/process_original_chang_savedir_test_use.py", "model/jTrans-finetune/", "jtrans_tokenizer/"],
+      "official_code": "https://github.com/vul337/JTrans",
+      "weights_source": "official repo release files (models.tar.gz / experiments.tar.gz as described in its README)",
+      "provided_artifacts": ["models/jtrans/obj_2_vec_jtrans.py", "models/jtrans/data.py", "models/jtrans/readidadata.py", "models/jtrans/datautils/"],
+      "reference": "Wang et al., jTrans (2022)"
+    },
+    "safe": {
+      "embedding_dim": 100,
+      "wrapper": "obj_2_vec_safe.py -> safe_get_embed(obj_file)",
+      "disassembler": "radare2",
+      "python": ["tensorflow"],
+      "expected_files": ["obj_2_vec_safe.py", "data/safe.pb", "data/i2v/word2id.json", "asm_embedding/", "neural_network/"],
+      "official_code": "https://github.com/gadiluna/SAFE",
+      "weights_source": "official repo: run download_model.sh to fetch data/safe.pb and data/i2v/",
+      "provided_artifacts": ["models/safe/obj_2_vec_safe.py"],
+      "reference": "Massarelli et al., SAFE (2019)"
+    },
+    "gemini": {
+      "embedding_dim": 64,
+      "wrapper": "obj_2_vec_gemini.py -> gemini_get_embed(obj_file)",
+      "disassembler": "ida",
+      "python": ["tensorflow"],
+      "expected_files": ["obj_2_vec_gemini.py", "graphnnSiamese.py", "featureExtractor/preprocessing_ida.py", "saved_model/graphnn-model_best.*"],
+      "official_code": "https://github.com/xiaojunxu/dnn-binary-code-similarity",
+      "weights_source": "official repo ships saved_model/ (graphnn-model_best.*)",
+      "provided_artifacts": ["models/gemini/obj_2_vec_gemini.py", "models/gemini/graphnnSiamese.py", "models/gemini/featureExtractor/"],
+      "reference": "Xu et al., Gemini (2017)"
+    },
+    "asm2vec": {
+      "embedding_dim": 200,
+      "wrapper": "bin2vec_asm2vec.py --bin <file> (CLI; writes output/<name>.pkl)",
+      "disassembler": "radare2",
+      "python": ["torch", "r2pipe", "click"],
+      "expected_files": ["bin2vec_asm2vec.py", "bin2asm_wr.py", "asm2vec_wr.py", "model.pt"],
+      "official_code": "no standalone official code (original implementation is inside https://github.com/McGill-DMaS/Kam1n0-Community); used the PyTorch port https://github.com/oalieno/asm2vec-pytorch",
+      "weights_source": "pretrained model.pt from the oalieno/asm2vec-pytorch repository",
+      "provided_artifacts": ["models/asm2vec/bin2vec_asm2vec.py", "models/asm2vec/bin2asm_wr.py", "models/asm2vec/asm2vec_wr.py"],
+      "reference": "Ding et al., Asm2Vec (2019)"
+    },
+    "graphemb": {
+      "embedding_dim": 64,
+      "wrapper": "obj_2_vec_graphemb.py -> graphemb_get_embed(obj_file)",
+      "disassembler": "radare2",
+      "python": ["numpy", "scipy", "networkx", "r2pipe"],
+      "expected_files": ["obj_2_vec_graphemb.py", "model/weights.npz", "data/i2v/embedding_matrix.npy", "data/i2v/word2id.json"],
+      "official_code": "https://github.com/lucamassarelli/Unsupervised-Features-Learning-For-Binary-Similarity",
+      "weights_source": "no official pretrained checkpoint; trained locally (weights provided in models/graphemb/model/). i2v instruction embeddings: run the official downloader.py -i2v, or copy data/i2v/ from the SAFE model directory (same SAFE-team i2v files)",
+      "provided_artifacts": ["models/graphemb/obj_2_vec_graphemb.py", "models/graphemb/model/weights.npz", "models/graphemb/model/config.json", "models/graphemb/scripts/"],
+      "reference": "Massarelli et al., GraphEmb (BAR 2019)"
+    },
+    "protst": {
+      "embedding_dim": 768,
+      "wrapper": "obj_2_vec_protst.py -> protst_get_embed(obj_file)",
+      "disassembler": "none (ELF function bytes)",
+      "python": ["torch", "pyelftools"],
+      "expected_files": ["obj_2_vec_protst.py", "protst_model.py", "model/pytorch_model.bin"],
+      "official_code": "https://github.com/purseclab/ProTST",
+      "weights_source": "official repo publishes code only (no pretrained checkpoint); retrain with the provided scripts: scripts/build_dataset.py (dataset builder), scripts/make_tokenizers.py, scripts/train_protst.py -> creates model/pytorch_model.bin",
+      "provided_artifacts": ["models/protst/obj_2_vec_protst.py", "models/protst/protst_model.py", "models/protst/scripts/"],
+      "retrain": "models/protst/scripts/train_protst.py",
+      "reference": "Lu et al., ProTST (SANER 2025)"
+    },
+    "orcas": {
+      "embedding_dim": 128,
+      "wrapper": "obj_2_vec_orcas.py -> orcas_get_embed(obj_file)",
+      "disassembler": "radare2",
+      "python": ["torch", "r2pipe"],
+      "expected_files": ["obj_2_vec_orcas.py", "orcas_model.py", "model/pytorch_model.bin", "model/config.json"],
+      "official_code": "https://github.com/Cao-Wuhui/ORCAS (dataset only; no model code or weights)",
+      "weights_source": "implementation and trained checkpoint provided in models/orcas/ (pytorch_model.bin); retraining scripts included",
+      "provided_artifacts": ["models/orcas/obj_2_vec_orcas.py", "models/orcas/orcas_model.py", "models/orcas/model/pytorch_model.bin", "models/orcas/model/config.json", "models/orcas/scripts/"],
+      "reference": "Wang et al., ORCAS (CIKM 2025)"
+    }
+  }
+}

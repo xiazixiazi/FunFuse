@@ -1,0 +1,5186 @@
+[
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1199650308_parse-datetime.c.bc",
+  "a": "debug_strfdatetime",
+  "b": "to_hour",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1199650308_parse-datetime.c.bc",
+  "a": "lookup_zone",
+  "b": "str_days",
+  "blocks_a": 10,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1199650308_parse-datetime.c.bc",
+  "a": "time_zone_str",
+  "b": "apply_relative_time",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1213282693_df.c.bc",
+  "a": "replace_invalid_chars",
+  "b": "replace_control_chars",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215002063_pwd.c.bc",
+  "a": "file_name_prepend",
+  "b": "nth_parent",
+  "blocks_a": 5,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "write_output",
+  "b": "skip_via_lseek",
+  "blocks_a": 5,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "alloc_obuf",
+  "b": "iread_fullblock",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "alloc_ibuf",
+  "b": "process_signals",
+  "blocks_a": 5,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "iftruncate",
+  "b": "maybe_close_stdout",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1397555242_head.c.bc",
+  "a": "xwrite_stdout",
+  "b": "diagnose_copy_fd_failure",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "setup_dir",
+  "b": "free_dir",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "fts_lfree",
+  "b": "fts_load",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "cwd_advance_fd",
+  "b": "leaf_optimization",
+  "blocks_a": 7,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1780258374_tail.c.bc",
+  "a": "dump_remainder",
+  "b": "fremote",
+  "blocks_a": 10,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1780258374_tail.c.bc",
+  "a": "any_symlinks",
+  "b": "xwrite_stdout",
+  "blocks_a": 5,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1780258374_tail.c.bc",
+  "a": "close_fd",
+  "b": "xlseek",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1846015616_lbracket.c.bc",
+  "a": "two_arguments",
+  "b": "find_int",
+  "blocks_a": 8,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "parse_field_count",
+  "b": "compare_nodes",
+  "blocks_a": 7,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "xfclose",
+  "b": "init_node",
+  "blocks_a": 8,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2379033153_copy.c.bc",
+  "a": "create_hard_link",
+  "b": "copy_dir",
+  "blocks_a": 5,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1199650308_parse-datetime.c.bc",
+  "a": "debug_print_relative_time",
+  "b": "debug_mktime_not_ok",
+  "blocks_a": 23,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "parse_symbols",
+  "b": "iwrite",
+  "blocks_a": 14,
+  "blocks_b": 28,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "invalidate_cache",
+  "b": "cleanup",
+  "blocks_a": 17,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "parse_integer",
+  "b": "iread",
+  "blocks_a": 12,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "copy_with_unblock",
+  "b": "print_stats",
+  "blocks_a": 14,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1215627775_dd.c.bc",
+  "a": "copy_with_block",
+  "b": "print_xfer_stats",
+  "blocks_a": 15,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1345246956_sum.c.bc",
+  "a": "bsd_sum_file",
+  "b": "sysv_sum_file",
+  "blocks_a": 21,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/173304853_md5sum.c.bc",
+  "a": "digest_file",
+  "b": "print_filename",
+  "blocks_a": 14,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "restore_initial_cwd",
+  "b": "fts_sort",
+  "blocks_a": 11,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "fts_stat",
+  "b": "leave_dir",
+  "blocks_a": 22,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1815758614_tr.c.bc",
+  "a": "squeeze_filter",
+  "b": "make_printable_str",
+  "blocks_a": 23,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1815758614_tr.c.bc",
+  "a": "read_and_delete",
+  "b": "get_spec_stats",
+  "blocks_a": 18,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1846015616_lbracket.c.bc",
+  "a": "binop",
+  "b": "three_arguments",
+  "blocks_a": 13,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1919001910_md5sum.c.bc",
+  "a": "print_filename",
+  "b": "digest_file",
+  "blocks_a": 11,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "open_input_files",
+  "b": "reap",
+  "blocks_a": 29,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "set_ordering",
+  "b": "pipe_fork",
+  "blocks_a": 20,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "stream_open",
+  "b": "maybe_create_temp",
+  "blocks_a": 18,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "key_to_opts",
+  "b": "zaptemp",
+  "blocks_a": 24,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "begfield",
+  "b": "limfield",
+  "blocks_a": 20,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2379033153_copy.c.bc",
+  "a": "set_owner",
+  "b": "sparse_copy",
+  "blocks_a": 23,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1213282693_df.c.bc",
+  "a": "get_dev",
+  "b": "decode_output_arg",
+  "blocks_a": 114,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1776641246_fts.c.bc",
+  "a": "fts_safe_changedir",
+  "b": "fts_build",
+  "blocks_a": 37,
+  "blocks_b": 125,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1815758614_tr.c.bc",
+  "a": "parse_str",
+  "b": "get_next",
+  "blocks_a": 117,
+  "blocks_b": 49,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/1846015616_lbracket.c.bc",
+  "a": "or",
+  "b": "binary_operator",
+  "blocks_a": 46,
+  "blocks_b": 59,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "merge",
+  "b": "compare",
+  "blocks_a": 45,
+  "blocks_b": 193,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "write_line",
+  "b": "sortlines",
+  "blocks_a": 88,
+  "blocks_b": 80,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2329090279_sort.c.bc",
+  "a": "fillbuf",
+  "b": "mergefps",
+  "blocks_a": 38,
+  "blocks_b": 77,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2379033153_copy.c.bc",
+  "a": "copy_reg",
+  "b": "extent_copy",
+  "blocks_a": 101,
+  "blocks_b": 42,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2423435681_test.c.bc",
+  "a": "binary_operator",
+  "b": "or",
+  "blocks_a": 59,
+  "blocks_b": 46,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2725399602_stat.c.bc",
+  "a": "print_it",
+  "b": "out_epoch_sec",
+  "blocks_a": 52,
+  "blocks_b": 80,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2811720679_paste.c.bc",
+  "a": "paste_serial",
+  "b": "paste_parallel",
+  "blocks_a": 44,
+  "blocks_b": 71,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2937338699_factor.c.bc",
+  "a": "prime_p",
+  "b": "print_factors",
+  "blocks_a": 32,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2937338699_factor.c.bc",
+  "a": "factor",
+  "b": "factor_using_pollard_rho2",
+  "blocks_a": 71,
+  "blocks_b": 96,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/2937338699_factor.c.bc",
+  "a": "factor_using_pollard_rho",
+  "b": "prime2_p",
+  "blocks_a": 64,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3360319641_expr.c.bc",
+  "a": "eval1",
+  "b": "eval6",
+  "blocks_a": 38,
+  "blocks_b": 123,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3360319641_expr.c.bc",
+  "a": "eval2",
+  "b": "eval",
+  "blocks_a": 46,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3417611924_fmt.c.bc",
+  "a": "fmt",
+  "b": "get_line",
+  "blocks_a": 66,
+  "blocks_b": 52,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3653992092_ls.c.bc",
+  "a": "print_name_with_quoting",
+  "b": "quote_name_buf",
+  "blocks_a": 71,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3653992092_ls.c.bc",
+  "a": "sort_files",
+  "b": "quote_name",
+  "blocks_a": 31,
+  "blocks_b": 53,
+  "bucket": "large"
+ },
+ {
+  "pkg": "coreutils",
+  "file": "coreutils/3653992092_ls.c.bc",
+  "a": "gobble_file",
+  "b": "length_of_file_name_and_frills",
+  "blocks_a": 182,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1035528044_obj-elf.c.bc",
+  "a": "obj_elf_ident",
+  "b": "adjust_stab_sections",
+  "blocks_a": 4,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1035528044_obj-elf.c.bc",
+  "a": "obj_elf_popsection",
+  "b": "get_section",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1039355033_i386linux.c.bc",
+  "a": "MY_bfd_copy_private_section_data",
+  "b": "linux_link_hash_newfunc",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1039355033_i386linux.c.bc",
+  "a": "linux_link_hash_table_create",
+  "b": "i386_aout_linux_object_p",
+  "blocks_a": 5,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1060325837_elf-strtab.c.bc",
+  "a": "elf_strtab_hash_newfunc",
+  "b": "strrevcmp",
+  "blocks_a": 5,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1071124893_elfedit.c.bc",
+  "a": "elf_machine",
+  "b": "elf_type",
+  "blocks_a": 9,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_swap_scnhdr_in",
+  "b": "pe_ILF_make_a_section",
+  "blocks_a": 10,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "pe_ILF_save_relocs",
+  "b": "pe_bfd_copy_private_bfd_data",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_amd64_reloc_name_lookup",
+  "b": "coff_print_aux",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "pe_ILF_make_a_symbol",
+  "b": "coff_classify_symbol",
+  "blocks_a": 5,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_set_arch_mach",
+  "b": "coff_new_section_hook",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "pe_mkobject_hook",
+  "b": "pex64_get_section_by_rva",
+  "blocks_a": 9,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_sort_func_alent",
+  "b": "in_reloc_p",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1156082173_coffgen.c.bc",
+  "a": "coff_gc_sweep_symbol",
+  "b": "build_debug_section",
+  "blocks_a": 7,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "pe_mkobject_hook",
+  "b": "pe_ILF_make_a_symbol",
+  "blocks_a": 9,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "pe_ILF_make_a_section",
+  "b": "in_reloc_p",
+  "blocks_a": 7,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "pe_bfd_copy_private_bfd_data",
+  "b": "coff_print_aux",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_sort_func_alent",
+  "b": "pe_ILF_save_relocs",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_i386_reloc_name_lookup",
+  "b": "coff_classify_symbol",
+  "blocks_a": 6,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_set_arch_mach",
+  "b": "coff_swap_scnhdr_in",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1013960644_messages.c.bc",
+  "a": "as_warn_internal",
+  "b": "as_bad_internal",
+  "blocks_a": 13,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1035528044_obj-elf.c.bc",
+  "a": "obj_elf_visibility",
+  "b": "obj_elf_symver",
+  "blocks_a": 16,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1035528044_obj-elf.c.bc",
+  "a": "obj_elf_section_type",
+  "b": "obj_elf_local",
+  "blocks_a": 16,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1035528044_obj-elf.c.bc",
+  "a": "obj_elf_size",
+  "b": "obj_elf_weak",
+  "blocks_a": 14,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1039355033_i386linux.c.bc",
+  "a": "linux_add_one_symbol",
+  "b": "i386linux_write_object_contents",
+  "blocks_a": 21,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1071124893_elfedit.c.bc",
+  "a": "elf_osabi",
+  "b": "process_archive",
+  "blocks_a": 19,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1092442292_rdcoff.c.bc",
+  "a": "parse_coff_struct_type",
+  "b": "parse_coff_enum_type",
+  "blocks_a": 17,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_amd64_reloc",
+  "b": "coff_amd64_rtype_to_howto",
+  "blocks_a": 19,
+  "blocks_b": 28,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_set_section_contents",
+  "b": "coff_apply_checksum",
+  "blocks_a": 13,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_set_alignment_hook",
+  "b": "pe_bfd_read_buildid",
+  "blocks_a": 18,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095396981_simple-object-elf.c.bc",
+  "a": "simple_object_elf_match",
+  "b": "simple_object_elf_find_sections",
+  "blocks_a": 29,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_set_section_contents",
+  "b": "coff_i386_reloc",
+  "blocks_a": 13,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_set_alignment_hook",
+  "b": "pe_bfd_read_buildid",
+  "blocks_a": 18,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1196181044_verilog.c.bc",
+  "a": "verilog_write_object_contents",
+  "b": "verilog_set_section_contents",
+  "blocks_a": 12,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1222233618_ldmain.c.bc",
+  "a": "multiple_definition",
+  "b": "warning_callback",
+  "blocks_a": 14,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1222233618_ldmain.c.bc",
+  "a": "warning_find_reloc",
+  "b": "multiple_common",
+  "blocks_a": 16,
+  "blocks_b": 22,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1222233618_ldmain.c.bc",
+  "a": "constructor_callback",
+  "b": "reloc_overflow",
+  "blocks_a": 18,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/123649286_dwarf2dbg.c.bc",
+  "a": "emit_inc_line_addr",
+  "b": "out_inc_line_addr",
+  "blocks_a": 22,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "walk_wild_file",
+  "b": "sort_def_symbol",
+  "blocks_a": 12,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "output_section_callback_fast",
+  "b": "walk_wild_section_general",
+  "blocks_a": 11,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1039355033_i386linux.c.bc",
+  "a": "linux_finish_dynamic_link",
+  "b": "linux_tally_symbols",
+  "blocks_a": 31,
+  "blocks_b": 33,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_write_object_contents",
+  "b": "coff_canonicalize_reloc",
+  "blocks_a": 149,
+  "blocks_b": 53,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "coff_slurp_symbol_table",
+  "b": "coff_compute_section_file_positions",
+  "blocks_a": 93,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "pe_bfd_object_p",
+  "b": "pex64_bfd_print_pdata_section",
+  "blocks_a": 78,
+  "blocks_b": 82,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095297296_pei-x86_64.c.bc",
+  "a": "styp_to_sec_flags",
+  "b": "pex64_dump_xdata",
+  "blocks_a": 63,
+  "blocks_b": 85,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1095396981_simple-object-elf.c.bc",
+  "a": "simple_object_elf_write_to_file",
+  "b": "simple_object_elf_copy_lto_debug_sections",
+  "blocks_a": 35,
+  "blocks_b": 77,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1156082173_coffgen.c.bc",
+  "a": "_bfd_coff_gc_mark",
+  "b": "coff_write_symbol",
+  "blocks_a": 31,
+  "blocks_b": 50,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_write_object_contents",
+  "b": "coff_compute_section_file_positions",
+  "blocks_a": 145,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_i386_rtype_to_howto",
+  "b": "styp_to_sec_flags",
+  "blocks_a": 32,
+  "blocks_b": 63,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1184735529_pei-i386.c.bc",
+  "a": "coff_canonicalize_reloc",
+  "b": "coff_slurp_symbol_table",
+  "blocks_a": 50,
+  "blocks_b": 93,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1222233618_ldmain.c.bc",
+  "a": "add_archive_element",
+  "b": "undefined_symbol",
+  "blocks_a": 32,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/123649286_dwarf2dbg.c.bc",
+  "a": "set_or_check_view",
+  "b": "get_filenum",
+  "blocks_a": 48,
+  "blocks_b": 38,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "print_statement",
+  "b": "ldlang_open_output",
+  "blocks_a": 120,
+  "blocks_b": 42,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "lang_vers_match",
+  "b": "lang_size_sections_1",
+  "blocks_a": 50,
+  "blocks_b": 163,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "open_input_bfds",
+  "b": "map_input_to_output_sections",
+  "blocks_a": 39,
+  "blocks_b": 41,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "topower",
+  "b": "print_input_section",
+  "blocks_a": 33,
+  "blocks_b": 38,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1268197640_ldlang.c.bc",
+  "a": "lang_do_assignments_1",
+  "b": "output_section_callback",
+  "blocks_a": 50,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/135559095_srec.c.bc",
+  "a": "srec_scan",
+  "b": "internal_srec_write_object_contents",
+  "blocks_a": 114,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1503347641_ieee.c.bc",
+  "a": "ieee_add_bb11",
+  "b": "ieee_lineno",
+  "blocks_a": 66,
+  "blocks_b": 109,
+  "bucket": "large"
+ },
+ {
+  "pkg": "binutils",
+  "file": "binutils/1503347641_ieee.c.bc",
+  "a": "ieee_variable",
+  "b": "ieee_define_named_type",
+  "blocks_a": 79,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_perform_user",
+  "b": "pop3_perform_auth",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_setup_connection",
+  "b": "pop3_done",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1138235115_rtsp.c.bc",
+  "a": "rtsp_setup_connection",
+  "b": "rtsp_connect",
+  "blocks_a": 5,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1139659386_socks.c.bc",
+  "a": "socks_cf_adjust_pollset",
+  "b": "socks_cf_query",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_block_statemach",
+  "b": "imap_is_bchar",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_doing",
+  "b": "imap_perform_login",
+  "blocks_a": 6,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_setup_connection",
+  "b": "imap_perform_authenticate",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1210149987_conncache.c.bc",
+  "a": "cpool_get_oldest_idle",
+  "b": "cpool_remove_conn",
+  "blocks_a": 9,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "mime_unpause",
+  "b": "mime_subparts_unbind",
+  "blocks_a": 8,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "mime_mem_read",
+  "b": "mime_file_seek",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "mime_mem_seek",
+  "b": "mime_file_read",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "encoder_7bit_read",
+  "b": "cr_mime_rewind",
+  "blocks_a": 6,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "encoder_nop_read",
+  "b": "mime_subparts_free",
+  "blocks_a": 5,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_perform_apop",
+  "b": "pop3_perform_user",
+  "blocks_a": 8,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_setup_connection",
+  "b": "pop3_done",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1387616977_cf-haproxy.c.bc",
+  "a": "cf_haproxy_close",
+  "b": "cf_haproxy_adjust_pollset",
+  "blocks_a": 10,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "init_completed",
+  "b": "protocol_getsock",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "connecting_getsock",
+  "b": "move_pending_to_connect",
+  "blocks_a": 4,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "domore_getsock",
+  "b": "perform_getsock",
+  "blocks_a": 6,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "doing_getsock",
+  "b": "add_next_timeout",
+  "blocks_a": 6,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_disconnect",
+  "b": "pop3_endofresp",
+  "blocks_a": 14,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_connect",
+  "b": "pop3_write",
+  "blocks_a": 23,
+  "blocks_b": 26,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_get_message",
+  "b": "pop3_perform_authentication",
+  "blocks_a": 11,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1138235115_rtsp.c.bc",
+  "a": "rtsp_done",
+  "b": "rtsp_rtp_write_resp",
+  "blocks_a": 13,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_perform_fetch",
+  "b": "imap_connect",
+  "blocks_a": 12,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_matchresp",
+  "b": "imap_atom",
+  "blocks_a": 12,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_done",
+  "b": "imap_perform_authentication",
+  "blocks_a": 16,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/116041455_multi_ev.c.bc",
+  "a": "mev_sh_entry_update",
+  "b": "mev_forget_socket",
+  "blocks_a": 27,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "mime_subparts_seek",
+  "b": "encoder_base64_read",
+  "blocks_a": 13,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "cr_mime_resume_from",
+  "b": "encoder_qp_read",
+  "blocks_a": 13,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "mime_size",
+  "b": "escape_string",
+  "blocks_a": 19,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_disconnect",
+  "b": "pop3_get_message",
+  "blocks_a": 14,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_perform_authentication",
+  "b": "pop3_connect",
+  "blocks_a": 20,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_write",
+  "b": "pop3_endofresp",
+  "blocks_a": 26,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "multi_done",
+  "b": "process_pending_handles",
+  "blocks_a": 17,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "multi_socket",
+  "b": "multi_handle_timeout",
+  "blocks_a": 18,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "mstate",
+  "b": "multi_xfers_add",
+  "blocks_a": 12,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1494320728_url.c.bc",
+  "a": "zonefrom_url",
+  "b": "setup_connection_internals",
+  "blocks_a": 13,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1494320728_url.c.bc",
+  "a": "setup_range",
+  "b": "url_match_http_multiplex",
+  "blocks_a": 11,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1494320728_url.c.bc",
+  "a": "url_match_result",
+  "b": "url_match_multiplex_limits",
+  "blocks_a": 13,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1047820071_pop3.c.bc",
+  "a": "pop3_do",
+  "b": "pop3_statemachine",
+  "blocks_a": 32,
+  "blocks_b": 109,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1138235115_rtsp.c.bc",
+  "a": "rtsp_do",
+  "b": "rtsp_filter_rtp",
+  "blocks_a": 81,
+  "blocks_b": 58,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1147077521_imap.c.bc",
+  "a": "imap_pp_statemachine",
+  "b": "imap_endofresp",
+  "blocks_a": 149,
+  "blocks_b": 38,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1226534382_mime.c.bc",
+  "a": "cr_mime_read",
+  "b": "read_part_content",
+  "blocks_a": 72,
+  "blocks_b": 40,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1299050506_pop3.c.bc",
+  "a": "pop3_statemachine",
+  "b": "pop3_do",
+  "blocks_a": 109,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "multi_wait",
+  "b": "multi_timeout",
+  "blocks_a": 58,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1418201292_multi.c.bc",
+  "a": "multi_done_locked",
+  "b": "multi_run_dirty",
+  "blocks_a": 39,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1494320728_url.c.bc",
+  "a": "override_login",
+  "b": "url_match_conn",
+  "blocks_a": 53,
+  "blocks_b": 73,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1494320728_url.c.bc",
+  "a": "parse_connect_to_slist",
+  "b": "parse_proxy",
+  "blocks_a": 82,
+  "blocks_b": 40,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1739263882_cf-https-connect.c.bc",
+  "a": "cf_hc_shutdown",
+  "b": "cf_hc_connect",
+  "blocks_a": 35,
+  "blocks_b": 98,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1924254188_sendf.c.bc",
+  "a": "do_init_writer_stack",
+  "b": "cw_download_write",
+  "blocks_a": 38,
+  "blocks_b": 53,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1924254188_sendf.c.bc",
+  "a": "cr_lc_read",
+  "b": "cr_in_read",
+  "blocks_a": 32,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/1965945921_ws.c.bc",
+  "a": "ws_enc_write_head",
+  "b": "ws_dec_pass",
+  "blocks_a": 47,
+  "blocks_b": 87,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/199382467_rtsp.c.bc",
+  "a": "rtsp_filter_rtp",
+  "b": "rtsp_do",
+  "blocks_a": 58,
+  "blocks_b": 81,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2002579145_cf-https-connect.c.bc",
+  "a": "cf_hc_shutdown",
+  "b": "cf_hc_connect",
+  "blocks_a": 35,
+  "blocks_b": 98,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2082835553_urlapi.c.bc",
+  "a": "set_url",
+  "b": "parse_authority",
+  "blocks_a": 40,
+  "blocks_b": 62,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2355050063_cf-socket.c.bc",
+  "a": "cf_socket_conn_is_alive",
+  "b": "cf_tcp_connect",
+  "blocks_a": 31,
+  "blocks_b": 59,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2355050063_cf-socket.c.bc",
+  "a": "cf_udp_connect",
+  "b": "cf_tcp_accept_connect",
+  "blocks_a": 42,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2379516546_http_chunks.c.bc",
+  "a": "httpchunk_readwrite",
+  "b": "cr_chunked_read",
+  "blocks_a": 88,
+  "blocks_b": 58,
+  "bucket": "large"
+ },
+ {
+  "pkg": "curl",
+  "file": "curl/2531046302_http_chunks.c.bc",
+  "a": "cr_chunked_read",
+  "b": "httpchunk_readwrite",
+  "blocks_a": 58,
+  "blocks_b": 88,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1051575594_comparator.cc.bc",
+  "a": "_ZNK7leveldb12_GLOBAL__N_122BytewiseComparatorImpl21FindShortestSeparatorEPNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKNS_5SliceE",
+  "b": "_ZNK7leveldb12_GLOBAL__N_122BytewiseComparatorImpl18FindShortSuccessorEPNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE",
+  "blocks_a": 7,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/116746345_dumpfile.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_121WriteBatchItemPrinter3PutERKNS_5SliceES4_",
+  "b": "_ZN7leveldb12_GLOBAL__N_121WriteBatchItemPrinter6DeleteERKNS_5SliceE",
+  "blocks_a": 10,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/137789959_db_impl.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_120CleanupIteratorStateEPvS1_",
+  "b": "_ZZN7leveldb6DBImpl14RecoverLogFileEmbPbPNS_11VersionEditEPmEN11LogReporter10CorruptionEmRKNS_6StatusE",
+  "blocks_a": 8,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_0f07",
+  "b": "VZERO_Fixup",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_M",
+  "b": "OP_Vex_2src_1",
+  "blocks_a": 6,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_Mask",
+  "b": "PCMPESTR_Fixup",
+  "blocks_a": 8,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_MMX",
+  "b": "OP_EMC",
+  "blocks_a": 6,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_E",
+  "b": "get64",
+  "blocks_a": 6,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_Monitor",
+  "b": "OP_Rounding",
+  "blocks_a": 8,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "HLE_Fixup3",
+  "b": "OP_SEG",
+  "blocks_a": 10,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_XS",
+  "b": "NOP_Fixup1",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "NOP_Fixup2",
+  "b": "OP_Mwait",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_Vex_2src",
+  "b": "OP_Vex_2src_2",
+  "blocks_a": 10,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "REP_Fixup",
+  "b": "OP_Mwaitx",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "get32s",
+  "b": "OP_indirE",
+  "blocks_a": 9,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "NOTRACK_Fixup",
+  "b": "OP_LWPCB_E",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_EX_Vex",
+  "b": "FXSAVE_Fixup",
+  "blocks_a": 5,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "XMM_Fixup",
+  "b": "OP_XMM_Vex",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_MS",
+  "b": "OP_C",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/2472279520_iterator.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_113EmptyIteratorD0Ev",
+  "b": "_ZN7leveldb12_GLOBAL__N_113EmptyIteratorD2Ev",
+  "blocks_a": 6,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/116746345_dumpfile.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_116PrintLogContentsEPNS_3EnvERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPFvmNS_5SliceEPNS_12WritableFileEESD_",
+  "b": "_ZN7leveldb12_GLOBAL__N_118CorruptionReporter10CorruptionEmRKNS_6StatusE",
+  "blocks_a": 12,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_3DNowSuffix",
+  "b": "HLE_Fixup1",
+  "blocks_a": 12,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "CMP_Fixup",
+  "b": "OP_REG",
+  "blocks_a": 18,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "PCLMUL_Fixup",
+  "b": "OP_EX_VexW",
+  "blocks_a": 20,
+  "blocks_b": 19,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "HLE_Fixup2",
+  "b": "VCMP_Fixup",
+  "blocks_a": 11,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_XMM",
+  "b": "OP_VEX",
+  "blocks_a": 14,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "prefix_name",
+  "b": "MOVBE_Fixup",
+  "blocks_a": 22,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_IMREG",
+  "b": "get_sib",
+  "blocks_a": 14,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "VPCOM_Fixup",
+  "b": "OP_ESreg",
+  "blocks_a": 21,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "CMPXCHG8B_Fixup",
+  "b": "OP_EX",
+  "blocks_a": 13,
+  "blocks_b": 26,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_G",
+  "b": "OP_DSreg",
+  "blocks_a": 23,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "CRC32_Fixup",
+  "b": "OP_REG_VexI4",
+  "blocks_a": 27,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "VPCMP_Fixup",
+  "b": "OP_EM",
+  "blocks_a": 23,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/2911509982_two_level_iterator.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_116TwoLevelIterator13InitDataBlockEv",
+  "b": "_ZN7leveldb12_GLOBAL__N_116TwoLevelIterator26SkipEmptyDataBlocksForwardEv",
+  "blocks_a": 15,
+  "blocks_b": 19,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/2911509982_two_level_iterator.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_116TwoLevelIterator15SetDataIteratorEPNS_8IteratorE",
+  "b": "_ZN7leveldb12_GLOBAL__N_116TwoLevelIterator27SkipEmptyDataBlocksBackwardEv",
+  "blocks_a": 13,
+  "blocks_b": 19,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3631864476_cache.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_115ShardedLRUCache5PruneEv",
+  "b": "_ZN7leveldb12_GLOBAL__N_115ShardedLRUCache6LookupERKNS_5SliceE",
+  "blocks_a": 15,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3735127863_memenv.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_116WritableFileImpl6AppendERKNS_5SliceE",
+  "b": "_ZN7leveldb12_GLOBAL__N_111InMemoryEnv11GetChildrenERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPSt6vectorIS7_SaIS7_EE",
+  "blocks_a": 19,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3735127863_memenv.cc.bc",
+  "a": "_ZNK7leveldb12_GLOBAL__N_19FileState4ReadEmmPNS_5SliceEPc",
+  "b": "_ZN7leveldb12_GLOBAL__N_19FileState5UnrefEv",
+  "blocks_a": 11,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3735127863_memenv.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_111InMemoryEnv15NewWritableFileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPPNS_12WritableFileE",
+  "b": "_ZNSt3mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPN7leveldb12_GLOBAL__N_19FileStateESt4lessIS5_ESaISt4pairIKS5_S9_EEE4findERSD_",
+  "blocks_a": 18,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3773094010_env_posix.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_117PosixWritableFile6AppendERKNS_5SliceE",
+  "b": "_ZN7leveldb12_GLOBAL__N_117PosixWritableFile5CloseEv",
+  "blocks_a": 24,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_E_memory",
+  "b": "OP_I",
+  "blocks_a": 240,
+  "blocks_b": 54,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "intel_operand_size",
+  "b": "OP_sI",
+  "blocks_a": 136,
+  "blocks_b": 43,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_E_register",
+  "b": "OP_EX_VexImmW",
+  "blocks_a": 32,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_I64",
+  "b": "OP_DIR",
+  "blocks_a": 52,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "OP_J",
+  "b": "get_vex_imm8",
+  "blocks_a": 40,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/1754013726_i386-dis.c.bc",
+  "a": "putop",
+  "b": "OP_OFF64",
+  "blocks_a": 246,
+  "blocks_b": 58,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3735127863_memenv.cc.bc",
+  "a": "_ZNSt3mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPN7leveldb12_GLOBAL__N_19FileStateESt4lessIS5_ESaISt4pairIKS5_S9_EEE5eraseERSD_",
+  "b": "_ZNSt3mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPN7leveldb12_GLOBAL__N_19FileStateESt4lessIS5_ESaISt4pairIKS5_S9_EEEixERSD_",
+  "blocks_a": 31,
+  "blocks_b": 69,
+  "bucket": "large"
+ },
+ {
+  "pkg": "leveldb",
+  "file": "leveldb/3773094010_env_posix.cc.bc",
+  "a": "_ZN7leveldb12_GLOBAL__N_18PosixEnv8ScheduleEPFvPvES2_",
+  "b": "_ZN7leveldb12_GLOBAL__N_18PosixEnv8LockFileERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEPPNS_8FileLockE",
+  "blocks_a": 37,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1109379763_pngrutil.c.bc",
+  "a": "png_read_filter_row_paeth_1byte_pixel",
+  "b": "png_read_buffer",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_strip_alpha_mod",
+  "b": "perform_formatting_test",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_background_set",
+  "b": "safecatn",
+  "blocks_a": 8,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_gray_to_rgb_mod",
+  "b": "sbit_modify",
+  "blocks_a": 8,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_filler_mod",
+  "b": "modifier_read",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "standard_info",
+  "b": "store_free",
+  "blocks_a": 5,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_range_check",
+  "b": "store_read",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_log",
+  "b": "store_freefile",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_write_reset",
+  "b": "image_transform_png_set_expand_gray_1_2_4_to_8_mod",
+  "blocks_a": 7,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_malloc",
+  "b": "transform_disable",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_image_row",
+  "b": "safecat",
+  "blocks_a": 5,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_add_alpha_mod",
+  "b": "image_transform_png_set_palette_to_rgb_mod",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_expand_mod",
+  "b": "store_read_reset",
+  "blocks_a": 10,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "safecatd",
+  "b": "store_warning",
+  "blocks_a": 8,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_end",
+  "b": "gamma_end",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_strip_16_mod",
+  "b": "image_transform_png_set_scale_16_mod",
+  "blocks_a": 10,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "make_size",
+  "b": "image_transform_png_set_expand_16_mod",
+  "blocks_a": 7,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1691025514_pngwrite.c.bc",
+  "a": "png_image_write_init",
+  "b": "image_memory_write",
+  "blocks_a": 9,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/2099004568_png.c.bc",
+  "a": "png_icc_profile_error",
+  "b": "png_colorspace_endpoints_match",
+  "blocks_a": 9,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/219835875_pngstest.c.bc",
+  "a": "checkopaque",
+  "b": "print_pixel",
+  "blocks_a": 9,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1109379763_pngrutil.c.bc",
+  "a": "png_decompress_chunk",
+  "b": "png_inflate",
+  "blocks_a": 23,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1109379763_pngrutil.c.bc",
+  "a": "png_read_filter_row_avg",
+  "b": "png_read_filter_row_paeth_multibyte_pixel",
+  "blocks_a": 29,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1109379763_pngrutil.c.bc",
+  "a": "png_inflate_claim",
+  "b": "png_cache_unknown_chunk",
+  "blocks_a": 12,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1109379763_pngrutil.c.bc",
+  "a": "png_read_filter_row_sub",
+  "b": "png_inflate_read",
+  "blocks_a": 19,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_info_imp",
+  "b": "set_store_for_write",
+  "blocks_a": 22,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_ensure_image",
+  "b": "signal_handler",
+  "blocks_a": 22,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_background_mod",
+  "b": "store_pool_delete",
+  "blocks_a": 12,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_storefile",
+  "b": "progressive_row",
+  "blocks_a": 14,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_tRNS_to_alpha_mod",
+  "b": "gamma_threshold_test",
+  "blocks_a": 12,
+  "blocks_b": 19,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "standard_info_part2",
+  "b": "store_read_imp",
+  "blocks_a": 12,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_enable",
+  "b": "store_memory_free",
+  "blocks_a": 11,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_height",
+  "b": "store_write",
+  "blocks_a": 14,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "image_transform_png_set_rgb_to_gray_ini",
+  "b": "image_transform_png_set_rgb_to_gray_set",
+  "blocks_a": 24,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "modifier_reset",
+  "b": "transform_image_validate",
+  "blocks_a": 12,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "summarize_gamma_errors",
+  "b": "image_pixel_add_alpha",
+  "blocks_a": 20,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "modifier_progressive_read",
+  "b": "transform_row",
+  "blocks_a": 21,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "gamma_info_imp",
+  "b": "test_standard",
+  "blocks_a": 12,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "set_store_for_read",
+  "b": "store_image_check",
+  "blocks_a": 30,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1691025514_pngwrite.c.bc",
+  "a": "png_write_image_16bit",
+  "b": "png_write_image_8bit",
+  "blocks_a": 21,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/219835875_pngstest.c.bc",
+  "a": "gpc_b16c",
+  "b": "write_one_file",
+  "blocks_a": 13,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "init_standard_palette",
+  "b": "standard_name",
+  "blocks_a": 43,
+  "blocks_b": 98,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "safecat_color_encoding",
+  "b": "perform_gamma_composition_tests",
+  "blocks_a": 97,
+  "blocks_b": 106,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "make_error",
+  "b": "standard_test",
+  "blocks_a": 36,
+  "blocks_b": 36,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "sequential_row",
+  "b": "standard_info_part1",
+  "blocks_a": 47,
+  "blocks_b": 72,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "transform_test",
+  "b": "image_transform_png_set_rgb_to_gray_mod",
+  "blocks_a": 54,
+  "blocks_b": 92,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "store_read_chunk",
+  "b": "image_pixel_init",
+  "blocks_a": 62,
+  "blocks_b": 80,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "gamma_test",
+  "b": "standard_check_text",
+  "blocks_a": 48,
+  "blocks_b": 197,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "make_transform_image",
+  "b": "gamma_image_validate",
+  "blocks_a": 43,
+  "blocks_b": 160,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "make_size_image",
+  "b": "gamma_transform_test",
+  "blocks_a": 55,
+  "blocks_b": 44,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "standard_image_validate",
+  "b": "store_message",
+  "blocks_a": 42,
+  "blocks_b": 71,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/1168394749_pngvalid.c.bc",
+  "a": "read_palette",
+  "b": "modifier_read_imp",
+  "blocks_a": 42,
+  "blocks_b": 47,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/219835875_pngstest.c.bc",
+  "a": "test_one_file",
+  "b": "compare_two_images",
+  "blocks_a": 66,
+  "blocks_b": 148,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/2318606469_pngimage.c.bc",
+  "a": "compare_read",
+  "b": "do_test",
+  "blocks_a": 95,
+  "blocks_b": 84,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/2532834137_pngrtran.c.bc",
+  "a": "png_do_expand",
+  "b": "png_do_gray_to_rgb",
+  "blocks_a": 66,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3362467485_pngtest.c.bc",
+  "a": "test_one_file",
+  "b": "count_zero_samples",
+  "blocks_a": 132,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3453130739_pngfix.c.bc",
+  "a": "read_chunk",
+  "b": "zlib_advance",
+  "blocks_a": 53,
+  "blocks_b": 60,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3453130739_pngfix.c.bc",
+  "a": "process_chunk",
+  "b": "one_file",
+  "blocks_a": 233,
+  "blocks_b": 36,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3453130739_pngfix.c.bc",
+  "a": "read_callback",
+  "b": "zlib_check",
+  "blocks_a": 152,
+  "blocks_b": 40,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3951558731_pngcp.c.bc",
+  "a": "advance_opt",
+  "b": "getsearchopts",
+  "blocks_a": 109,
+  "blocks_b": 51,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libpng",
+  "file": "libpng/3951558731_pngcp.c.bc",
+  "a": "write_png",
+  "b": "cppng",
+  "blocks_a": 68,
+  "blocks_b": 139,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRngPErrMemory",
+  "b": "xmlRngPErr",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGValidateDefinitionList",
+  "b": "xmlRngVErrMemory",
+  "blocks_a": 9,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGSkipIgnored",
+  "b": "xmlRelaxNGDefName",
+  "blocks_a": 9,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGSchemaTypeCheck",
+  "b": "xmlRelaxNGFreeTypeLibrary",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGDefaultTypeCheck",
+  "b": "xmlRelaxNGDefaultTypeHave",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1204349928_debugXML.c.bc",
+  "a": "xmlCtxtDumpNodeList",
+  "b": "xmlCtxtDumpSpaces",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1204349928_debugXML.c.bc",
+  "a": "xmlShellRegisterNamespace",
+  "b": "xmlShellRegisterRootNamespaces",
+  "blocks_a": 10,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1311901684_SAX2.c.bc",
+  "a": "xmlErrValid",
+  "b": "xmlFatalErrMsg",
+  "blocks_a": 9,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1311901684_SAX2.c.bc",
+  "a": "xmlNsWarnMsg",
+  "b": "xmlSAX2ErrMemory",
+  "blocks_a": 6,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1311901684_SAX2.c.bc",
+  "a": "xmlSAX2DecodeAttrEntities",
+  "b": "xmlNsErrMsg",
+  "blocks_a": 5,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1462705600_c14n.c.bc",
+  "a": "xmlC14NNsCompare",
+  "b": "xmlC14NPrintNamespaces",
+  "blocks_a": 5,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1462705600_c14n.c.bc",
+  "a": "xmlC14NFreeCtx",
+  "b": "xmlC14NIsNodeInNodeset",
+  "blocks_a": 10,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathNewCompExpr",
+  "b": "xmlPointerListCreate",
+  "blocks_a": 6,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathErrMemory",
+  "b": "xmlXPathDebugDumpNode",
+  "blocks_a": 10,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathCheckOpLimit",
+  "b": "xmlXPathCompOpEvalPredicate",
+  "blocks_a": 5,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/2046953018_xmlIO.c.bc",
+  "a": "xmlFileOpenW",
+  "b": "xmlGzfileOpenW",
+  "blocks_a": 10,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/2046953018_xmlIO.c.bc",
+  "a": "xmlFileWrite",
+  "b": "xmlGzfileOpen",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/2046953018_xmlIO.c.bc",
+  "a": "xmlFileFlush",
+  "b": "xmlFdWrite",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/2138584991_HTMLparser.c.bc",
+  "a": "htmlNodeInfoPush",
+  "b": "htmlSkipBlankChars",
+  "blocks_a": 9,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/2138584991_HTMLparser.c.bc",
+  "a": "htmlParseLookupCommentEnd",
+  "b": "htmlParseErrInt",
+  "blocks_a": 6,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGElemPush",
+  "b": "xmlRelaxNGGetElements",
+  "blocks_a": 13,
+  "blocks_b": 28,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGNewStates",
+  "b": "xmlRelaxNGNormExtSpace",
+  "blocks_a": 17,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGValidateElementEnd",
+  "b": "xmlRelaxNGFreeDocument",
+  "blocks_a": 21,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGTryCompile",
+  "b": "xmlRelaxNGParseDocument",
+  "blocks_a": 13,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParsePatterns",
+  "b": "xmlRelaxNGValidateCompiledContent",
+  "blocks_a": 19,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGDumpValidError",
+  "b": "xmlRelaxNGFreeGrammar",
+  "blocks_a": 20,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGProcessExternalRef",
+  "b": "xmlRelaxNGParseInterleave",
+  "blocks_a": 28,
+  "blocks_b": 26,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGCheckReference",
+  "b": "xmlRelaxNGNewDefine",
+  "blocks_a": 19,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGGetDataTypeLibrary",
+  "b": "xmlRelaxNGAttributeMatch",
+  "blocks_a": 20,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGFreeStates",
+  "b": "xmlRelaxNGNodeMatchesList",
+  "blocks_a": 17,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGPopErrors",
+  "b": "xmlRelaxNGIsNullable",
+  "blocks_a": 12,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGValidateDatatype",
+  "b": "xmlRelaxNGIsCompilable",
+  "blocks_a": 27,
+  "blocks_b": 28,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGLogBestError",
+  "b": "xmlRelaxNGNormalize",
+  "blocks_a": 12,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseImportRef",
+  "b": "xmlRelaxNGCompareNameClasses",
+  "blocks_a": 11,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGValidateCompiledCallback",
+  "b": "xmlRelaxNGAddStates",
+  "blocks_a": 12,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGCheckCycles",
+  "b": "xmlRelaxNGSchemaFacetCheck",
+  "blocks_a": 15,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGSchemaTypeCompare",
+  "b": "xmlRelaxNGFreeValidState",
+  "blocks_a": 12,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseExceptNameClass",
+  "b": "xmlRelaxNGValidateAttributeList",
+  "blocks_a": 30,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1204349928_debugXML.c.bc",
+  "a": "xmlCtxtCheckName",
+  "b": "xmlCtxtDumpDocumentHead",
+  "blocks_a": 11,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1204349928_debugXML.c.bc",
+  "a": "xmlCtxtNsCheckScope",
+  "b": "xmlCtxtDumpString",
+  "blocks_a": 18,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGShowValidError",
+  "b": "xmlRelaxNGValidateDefinition",
+  "blocks_a": 48,
+  "blocks_b": 50,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseElement",
+  "b": "xmlRelaxNGCheckGroupAttrs",
+  "blocks_a": 37,
+  "blocks_b": 45,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGCheckCombine",
+  "b": "xmlRelaxNGParseStart",
+  "blocks_a": 50,
+  "blocks_b": 39,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGFreeDefine",
+  "b": "xmlRelaxNGParseNameClass",
+  "blocks_a": 36,
+  "blocks_b": 96,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParsePattern",
+  "b": "xmlRelaxNGDumpDefine",
+  "blocks_a": 232,
+  "blocks_b": 61,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGCheckRules",
+  "b": "xmlRelaxNGCompile",
+  "blocks_a": 295,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGValidateAttribute",
+  "b": "xmlRelaxNGDefaultTypeCompare",
+  "blocks_a": 33,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGAddValidError",
+  "b": "xmlRelaxNGRemoveRedefine",
+  "blocks_a": 34,
+  "blocks_b": 43,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseGrammar",
+  "b": "xmlRelaxNGComputeInterleaves",
+  "blocks_a": 63,
+  "blocks_b": 82,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGElementMatch",
+  "b": "xmlRelaxNGSimplify",
+  "blocks_a": 45,
+  "blocks_b": 106,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseGrammarContent",
+  "b": "xmlRelaxNGValidateValue",
+  "blocks_a": 106,
+  "blocks_b": 122,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/12013965_relaxng.c.bc",
+  "a": "xmlRelaxNGParseValue",
+  "b": "xmlRelaxNGNewValidState",
+  "blocks_a": 66,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1204349928_debugXML.c.bc",
+  "a": "xmlCtxtDumpOneNode",
+  "b": "xmlCtxtGenericNodeCheck",
+  "blocks_a": 218,
+  "blocks_b": 61,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1311901684_SAX2.c.bc",
+  "a": "xmlSAX2Text",
+  "b": "xmlSAX2TextNode",
+  "blocks_a": 42,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1311901684_SAX2.c.bc",
+  "a": "xmlSAX2AttributeInternal",
+  "b": "xmlSAX2AttributeNs",
+  "blocks_a": 137,
+  "blocks_b": 68,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathCompOpEval",
+  "b": "xmlXPathCompareNodeSets",
+  "blocks_a": 221,
+  "blocks_b": 46,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathCompareNodeSetValue",
+  "b": "xmlXPathEscapeUriFunction",
+  "blocks_a": 84,
+  "blocks_b": 40,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathDebugDumpStepOp",
+  "b": "xmlXPathNodeCollectAndTest",
+  "blocks_a": 74,
+  "blocks_b": 290,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathParseNameComplex",
+  "b": "xmlXPathNodeSetFilter",
+  "blocks_a": 57,
+  "blocks_b": 65,
+  "bucket": "large"
+ },
+ {
+  "pkg": "libxml2",
+  "file": "libxml2/1956287634_xpath.c.bc",
+  "a": "xmlXPathCompPathExpr",
+  "b": "xmlXPathCmpNodesExt",
+  "blocks_a": 185,
+  "blocks_b": 82,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1632790642_liolib.c.bc",
+  "a": "g_iofile",
+  "b": "io_type",
+  "blocks_a": 8,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1632790642_liolib.c.bc",
+  "a": "f_gc",
+  "b": "io_lines",
+  "blocks_a": 4,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1632790642_liolib.c.bc",
+  "a": "io_open",
+  "b": "f_seek",
+  "blocks_a": 7,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1632790642_liolib.c.bc",
+  "a": "io_readline",
+  "b": "io_close",
+  "blocks_a": 10,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1759989489_lmathlib.c.bc",
+  "a": "math_abs",
+  "b": "math_max",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1759989489_lmathlib.c.bc",
+  "a": "math_fmod",
+  "b": "math_log",
+  "blocks_a": 9,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1759989489_lmathlib.c.bc",
+  "a": "math_randomseed",
+  "b": "math_modf",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1759989489_lmathlib.c.bc",
+  "a": "math_min",
+  "b": "math_type",
+  "blocks_a": 5,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1759989489_lmathlib.c.bc",
+  "a": "math_ceil",
+  "b": "math_toint",
+  "blocks_a": 6,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2174487758_ldblib.c.bc",
+  "a": "db_upvaluejoin",
+  "b": "hookf",
+  "blocks_a": 9,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2174487758_ldblib.c.bc",
+  "a": "db_debug",
+  "b": "db_getuservalue",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2174487758_ldblib.c.bc",
+  "a": "db_setcstacklimit",
+  "b": "db_traceback",
+  "blocks_a": 4,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_upper",
+  "b": "getdetails",
+  "blocks_a": 4,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_packsize",
+  "b": "str_dump",
+  "blocks_a": 8,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "gmatch",
+  "b": "str_char",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_lower",
+  "b": "gmatch_aux",
+  "blocks_a": 4,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2792347748_lcorolib.c.bc",
+  "a": "auxresume",
+  "b": "luaB_costatus",
+  "blocks_a": 8,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2792347748_lcorolib.c.bc",
+  "a": "luaB_yieldable",
+  "b": "luaB_auxwrap",
+  "blocks_a": 4,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2858700615_lua.c.bc",
+  "a": "report",
+  "b": "msghandler",
+  "blocks_a": 5,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3087470390_ltablib.c.bc",
+  "a": "sort_comp",
+  "b": "tremove",
+  "blocks_a": 4,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1632790642_liolib.c.bc",
+  "a": "read_line",
+  "b": "g_write",
+  "blocks_a": 15,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/1658621235_ltable.c.bc",
+  "a": "mainposition",
+  "b": "getgeneric",
+  "blocks_a": 13,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2174487758_ldblib.c.bc",
+  "a": "db_gethook",
+  "b": "db_setlocal",
+  "blocks_a": 18,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2174487758_ldblib.c.bc",
+  "a": "db_sethook",
+  "b": "db_getlocal",
+  "blocks_a": 11,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "arith",
+  "b": "str_byte",
+  "blocks_a": 16,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_sub",
+  "b": "singlematch",
+  "blocks_a": 11,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_rep",
+  "b": "match_class",
+  "blocks_a": 11,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/246579457_lobject.c.bc",
+  "a": "addstr2buff",
+  "b": "intarith",
+  "blocks_a": 14,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2529029649_lutf8lib.c.bc",
+  "a": "iter_aux",
+  "b": "byteoffset",
+  "blocks_a": 17,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2529029649_lutf8lib.c.bc",
+  "a": "utflen",
+  "b": "codepoint",
+  "blocks_a": 25,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2998443424_lvm.c.bc",
+  "a": "lessequalothers",
+  "b": "lessthanothers",
+  "blocks_a": 16,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3087470390_ltablib.c.bc",
+  "a": "checktab",
+  "b": "tunpack",
+  "blocks_a": 11,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/32453538_lgc.c.bc",
+  "a": "fullgen",
+  "b": "clearbykeys",
+  "blocks_a": 12,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/32453538_lgc.c.bc",
+  "a": "markmt",
+  "b": "freeobj",
+  "blocks_a": 28,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/32453538_lgc.c.bc",
+  "a": "reallymarkobject",
+  "b": "clearbyvalues",
+  "blocks_a": 23,
+  "blocks_b": 26,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3487665403_loadlib.c.bc",
+  "a": "ll_require",
+  "b": "setpath",
+  "blocks_a": 18,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3566570194_llex.c.bc",
+  "a": "skip_sep",
+  "b": "gethexa",
+  "blocks_a": 20,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3566570194_llex.c.bc",
+  "a": "check_next2",
+  "b": "inclinenumber",
+  "blocks_a": 12,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3715743416_loslib.c.bc",
+  "a": "getfield",
+  "b": "os_date",
+  "blocks_a": 13,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/4053293283_lparser.c.bc",
+  "a": "createlabel",
+  "b": "funcargs",
+  "blocks_a": 20,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_unpack",
+  "b": "match",
+  "blocks_a": 62,
+  "blocks_b": 108,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "getoption",
+  "b": "str_find_aux",
+  "blocks_a": 46,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/2360453532_lstrlib.c.bc",
+  "a": "str_pack",
+  "b": "str_format",
+  "blocks_a": 77,
+  "blocks_b": 77,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/32453538_lgc.c.bc",
+  "a": "atomic",
+  "b": "propagatemark",
+  "blocks_a": 54,
+  "blocks_b": 130,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/32453538_lgc.c.bc",
+  "a": "traverseephemeron",
+  "b": "singlestep",
+  "blocks_a": 36,
+  "blocks_b": 71,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/3566570194_llex.c.bc",
+  "a": "read_long_string",
+  "b": "read_numeral",
+  "blocks_a": 51,
+  "blocks_b": 45,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/4053293283_lparser.c.bc",
+  "a": "restassign",
+  "b": "subexpr",
+  "blocks_a": 39,
+  "blocks_b": 43,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/4053293283_lparser.c.bc",
+  "a": "singlevaraux",
+  "b": "body",
+  "blocks_a": 33,
+  "blocks_b": 38,
+  "bucket": "large"
+ },
+ {
+  "pkg": "lua",
+  "file": "lua/4206270842_luac.c.bc",
+  "a": "PrintFunction",
+  "b": "pmain",
+  "blocks_a": 130,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1006709211_bf_lbuf.c.bc",
+  "a": "linebuffer_read",
+  "b": "linebuffer_new",
+  "blocks_a": 4,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1014039110_statem_clnt.c.bc",
+  "a": "tls_process_as_hello_retry_request",
+  "b": "tls_construct_cke_srp",
+  "blocks_a": 9,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1023939679_e_afalg.c.bc",
+  "a": "afalg_cipher_cleanup",
+  "b": "afalg_ciphers",
+  "blocks_a": 7,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1037268184_ecdsatest.c.bc",
+  "a": "x9_62_tests",
+  "b": "fbytes",
+  "blocks_a": 7,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1052554953_ec_pmeth.c.bc",
+  "a": "pkey_ec_init",
+  "b": "pkey_ec_sign",
+  "blocks_a": 4,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1052554953_ec_pmeth.c.bc",
+  "a": "pkey_ec_paramgen",
+  "b": "pkey_ec_derive",
+  "blocks_a": 7,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1069005078_err.c.bc",
+  "a": "do_err_strings_init_ossl_",
+  "b": "ERR_STATE_free",
+  "blocks_a": 5,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1079591300_ssl_lib.c.bc",
+  "a": "nss_keylog_int",
+  "b": "ssl_session_cmp",
+  "blocks_a": 9,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1079591300_ssl_lib.c.bc",
+  "a": "ssl_check_allowed_versions",
+  "b": "ssl_start_async_job",
+  "blocks_a": 6,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1079591300_ssl_lib.c.bc",
+  "a": "ct_strict",
+  "b": "clear_ciphers",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1079591300_ssl_lib.c.bc",
+  "a": "ct_move_scts",
+  "b": "ssl_io_intern",
+  "blocks_a": 10,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1114957501_bio_enc_test.c.bc",
+  "a": "test_bio_enc_aes_256_ofb",
+  "b": "test_bio_enc_chacha20_poly1305",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1114957501_bio_enc_test.c.bc",
+  "a": "test_bio_enc_aes_128_ctr",
+  "b": "test_bio_enc_chacha20",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1114957501_bio_enc_test.c.bc",
+  "a": "test_bio_enc_aes_128_cbc",
+  "b": "test_bio_enc_aes_256_cfb",
+  "blocks_a": 4,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/111816747_evp_extra_test.c.bc",
+  "a": "test_EVP_SM2_verify",
+  "b": "test_EVP_PKCS82PKEY",
+  "blocks_a": 10,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/111816747_evp_extra_test.c.bc",
+  "a": "test_EVP_DigestVerifyInit",
+  "b": "test_d2i_AutoPrivateKey",
+  "blocks_a": 6,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1120870667_rsa_pmeth.c.bc",
+  "a": "check_padding_md",
+  "b": "pkey_pss_init",
+  "blocks_a": 8,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1120870667_rsa_pmeth.c.bc",
+  "a": "pkey_rsa_copy",
+  "b": "pkey_rsa_decrypt",
+  "blocks_a": 7,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1168490178_dh_pmeth.c.bc",
+  "a": "pkey_dh_copy",
+  "b": "pkey_dh_init",
+  "blocks_a": 8,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1171928714_ecp_nistz256.c.bc",
+  "a": "ecp_nistz256_is_affine_G",
+  "b": "ecp_nistz256_window_have_precompute_mult",
+  "blocks_a": 7,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1014039110_statem_clnt.c.bc",
+  "a": "ssl_cipher_list_to_bytes",
+  "b": "set_client_ciphersuite",
+  "blocks_a": 28,
+  "blocks_b": 22,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1016547721_stack.c.bc",
+  "a": "internal_find",
+  "b": "sk_reserve",
+  "blocks_a": 16,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1045541024_pkey_meth_kdf_test.c.bc",
+  "a": "test_kdf_scrypt",
+  "b": "test_kdf_hkdf",
+  "blocks_a": 23,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1052554953_ec_pmeth.c.bc",
+  "a": "pkey_ec_keygen",
+  "b": "pkey_ec_kdf_derive",
+  "blocks_a": 12,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1052554953_ec_pmeth.c.bc",
+  "a": "pkey_ec_copy",
+  "b": "pkey_ec_ctrl_str",
+  "blocks_a": 11,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1108879924_x_int64.c.bc",
+  "a": "uint32_c2i",
+  "b": "uint64_c2i",
+  "blocks_a": 16,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/111816747_evp_extra_test.c.bc",
+  "a": "test_set_get_raw_keys_int",
+  "b": "test_EVP_PKEY_check",
+  "blocks_a": 13,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/111816747_evp_extra_test.c.bc",
+  "a": "test_EVP_DigestSignInit",
+  "b": "test_EVP_SM2",
+  "blocks_a": 13,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1120870667_rsa_pmeth.c.bc",
+  "a": "pkey_rsa_sign",
+  "b": "pkey_rsa_keygen",
+  "blocks_a": 25,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1120870667_rsa_pmeth.c.bc",
+  "a": "pkey_rsa_verifyrecover",
+  "b": "pkey_rsa_verify",
+  "blocks_a": 18,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1163342453_v3_conf.c.bc",
+  "a": "v3_generic_extension",
+  "b": "do_ext_nconf",
+  "blocks_a": 13,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1168490178_dh_pmeth.c.bc",
+  "a": "pkey_dh_ctrl_str",
+  "b": "pkey_dh_derive",
+  "blocks_a": 18,
+  "blocks_b": 22,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1171928714_ecp_nistz256.c.bc",
+  "a": "ecp_nistz256_inv_mod_ord",
+  "b": "ecp_nistz256_get_affine",
+  "blocks_a": 13,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1213307340_verify.c.bc",
+  "a": "cb",
+  "b": "check",
+  "blocks_a": 11,
+  "blocks_b": 22,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1214905425_srp_vfy.c.bc",
+  "a": "t_fromb64",
+  "b": "SRP_gN_place_bn",
+  "blocks_a": 19,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1254311872_ec_ameth.c.bc",
+  "a": "do_EC_KEY_print",
+  "b": "eckey_priv_encode",
+  "blocks_a": 21,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1254311872_ec_ameth.c.bc",
+  "a": "eckey_type2param",
+  "b": "eckey_pub_encode",
+  "blocks_a": 12,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1284622485_a_strex.c.bc",
+  "a": "do_buf",
+  "b": "do_esc_char",
+  "blocks_a": 25,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1295759966_e_aria.c.bc",
+  "a": "aria_ccm_ctrl",
+  "b": "aria_gcm_init_key",
+  "blocks_a": 26,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1296033257_extensions.c.bc",
+  "a": "final_maxfragmentlen",
+  "b": "final_early_data",
+  "blocks_a": 11,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1006709211_bf_lbuf.c.bc",
+  "a": "linebuffer_write",
+  "b": "linebuffer_ctrl",
+  "blocks_a": 35,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1023939679_e_afalg.c.bc",
+  "a": "afalg_do_cipher",
+  "b": "afalg_cipher_init",
+  "blocks_a": 45,
+  "blocks_b": 33,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1120870667_rsa_pmeth.c.bc",
+  "a": "pkey_rsa_ctrl",
+  "b": "pkey_rsa_ctrl_str",
+  "blocks_a": 71,
+  "blocks_b": 44,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1168490178_dh_pmeth.c.bc",
+  "a": "pkey_dh_ctrl",
+  "b": "pkey_dh_paramgen",
+  "blocks_a": 33,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1171928714_ecp_nistz256.c.bc",
+  "a": "ecp_nistz256_points_mul",
+  "b": "ecp_nistz256_mult_precompute",
+  "blocks_a": 72,
+  "blocks_b": 45,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1254794268_s_cb.c.bc",
+  "a": "security_callback_debug",
+  "b": "do_print_sigalgs",
+  "blocks_a": 56,
+  "blocks_b": 43,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1273552476_format_output.c.bc",
+  "a": "test_fail_string_common",
+  "b": "test_fail_bignum_common",
+  "blocks_a": 58,
+  "blocks_b": 52,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1284622485_a_strex.c.bc",
+  "a": "do_name_ex",
+  "b": "do_print_ex",
+  "blocks_a": 35,
+  "blocks_b": 41,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1295759966_e_aria.c.bc",
+  "a": "aria_ccm_cipher",
+  "b": "aria_gcm_ctrl",
+  "blocks_a": 48,
+  "blocks_b": 54,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1296033257_extensions.c.bc",
+  "a": "final_key_share",
+  "b": "final_server_name",
+  "blocks_a": 37,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1311000887_ssl_ciph.c.bc",
+  "a": "ssl_cipher_apply_rule",
+  "b": "ssl_cipher_process_rulestr",
+  "blocks_a": 73,
+  "blocks_b": 66,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1352153116_tasn_enc.c.bc",
+  "a": "asn1_ex_i2c",
+  "b": "asn1_template_ex_i2d",
+  "blocks_a": 31,
+  "blocks_b": 45,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1369992230_bss_acpt.c.bc",
+  "a": "acpt_ctrl",
+  "b": "acpt_state",
+  "blocks_a": 45,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/141477454_tls13ccstest.c.bc",
+  "a": "test_tls13ccs",
+  "b": "watchccs_write",
+  "blocks_a": 81,
+  "blocks_b": 45,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1472270699_bss_dgram.c.bc",
+  "a": "dgram_ctrl",
+  "b": "dgram_read",
+  "blocks_a": 80,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1550157630_handshake_helper.c.bc",
+  "a": "do_handshake_internal",
+  "b": "do_connect_step",
+  "blocks_a": 164,
+  "blocks_b": 75,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1657528817_stack_test.c.bc",
+  "a": "test_int_stack",
+  "b": "test_uchar_stack",
+  "blocks_a": 59,
+  "blocks_b": 31,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1682186630_e_aes_cbc_hmac_sha256.c.bc",
+  "a": "aesni_cbc_hmac_sha256_cipher",
+  "b": "aesni_cbc_hmac_sha256_ctrl",
+  "blocks_a": 85,
+  "blocks_b": 84,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/176058614_asn1_gen.c.bc",
+  "a": "generate_v3",
+  "b": "asn1_cb",
+  "blocks_a": 92,
+  "blocks_b": 56,
+  "bucket": "large"
+ },
+ {
+  "pkg": "openssl",
+  "file": "openssl/1808770229_bss_conn.c.bc",
+  "a": "conn_state",
+  "b": "conn_ctrl",
+  "blocks_a": 34,
+  "blocks_b": 42,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "incrblobSeek",
+  "b": "incrblobClose",
+  "blocks_a": 6,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "findSqlFunc",
+  "b": "qrfOneJsonRow",
+  "blocks_a": 10,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "incrblobOutput",
+  "b": "DbHookCmd",
+  "blocks_a": 7,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "DbTransPostCmd",
+  "b": "safeToUseEvalObjv",
+  "blocks_a": 5,
+  "blocks_b": 4,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "incrblobWideSeek",
+  "b": "qrfLoadAlignment",
+  "blocks_a": 6,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfPrintAligned",
+  "b": "qrfRowSeparator",
+  "blocks_a": 6,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "createIncrblobChannel",
+  "b": "incrblobInput",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "DbWalHandler",
+  "b": "DbTraceV2Handler",
+  "blocks_a": 6,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfRTrim",
+  "b": "auth_callback",
+  "blocks_a": 5,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "agginfoFree",
+  "b": "sqlite3SrcListAssignCursors",
+  "blocks_a": 5,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3ExprForVectorField",
+  "b": "jsonReturnStringAsBlob",
+  "blocks_a": 10,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "pthreadMutexFree",
+  "b": "sqlite3ExprListAppendGrow",
+  "blocks_a": 8,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3VdbeTypeofColumn",
+  "b": "sqlite3PagerWrite",
+  "blocks_a": 6,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "minmaxFunc",
+  "b": "exprIdxCover",
+  "blocks_a": 8,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "explainSimpleCount",
+  "b": "havingToWhereExprCb",
+  "blocks_a": 9,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "unixFetch",
+  "b": "btreeInvokeBusyHandler",
+  "blocks_a": 6,
+  "blocks_b": 6,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "vdbeClrCopy",
+  "b": "readDbPage",
+  "blocks_a": 5,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "rankValueFunc",
+  "b": "sqlite3PagerLookup",
+  "blocks_a": 9,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "addToSavepointBitvecs",
+  "b": "getLockingMode",
+  "blocks_a": 6,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "ntileInvFunc",
+  "b": "unixNextSystemCall",
+  "blocks_a": 4,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfColDataEnlarge",
+  "b": "dbEvalRowInfo",
+  "blocks_a": 14,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfEqpRenderLevel",
+  "b": "qrfWidthPrint",
+  "blocks_a": 11,
+  "blocks_b": 27,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "dbReleaseStmt",
+  "b": "qrfBoxSeparator",
+  "blocks_a": 15,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfAppendWithTabs",
+  "b": "dbEvalStep",
+  "blocks_a": 26,
+  "blocks_b": 26,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "incrblobClose2",
+  "b": "qrfEqpRender",
+  "blocks_a": 11,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfDisplayWidth",
+  "b": "dbEvalFinalize",
+  "blocks_a": 27,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "applyAffinity",
+  "b": "whereAddLimitExpr",
+  "blocks_a": 22,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "clearCellOverflow",
+  "b": "jsonStringGrow",
+  "blocks_a": 30,
+  "blocks_b": 29,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3BtreeSetPageSize",
+  "b": "parseHhMmSs",
+  "blocks_a": 19,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3VtabDisconnect",
+  "b": "unixCheckReservedLock",
+  "blocks_a": 14,
+  "blocks_b": 11,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "tokenExpr",
+  "b": "jsonEachBestIndex",
+  "blocks_a": 14,
+  "blocks_b": 18,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "parserStackRealloc",
+  "b": "sqlite3BtreePutData",
+  "blocks_a": 12,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "renameWalkWith",
+  "b": "resizeResolveLabel",
+  "blocks_a": 30,
+  "blocks_b": 23,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "analyzeAggFuncArgs",
+  "b": "sqlite3VdbeMemNumerify",
+  "blocks_a": 22,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "getAndInitPage",
+  "b": "exprCodeVector",
+  "blocks_a": 14,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3AnalysisLoad",
+  "b": "unixSetSystemCall",
+  "blocks_a": 28,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "heightOfSelect",
+  "b": "exprMightBeIndexed2",
+  "blocks_a": 30,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3ExprFunction",
+  "b": "walIndexPageRealloc",
+  "blocks_a": 21,
+  "blocks_b": 16,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3GenerateRowIndexDelete",
+  "b": "readSuperJournal",
+  "blocks_a": 23,
+  "blocks_b": 25,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3TableColumnToStorage",
+  "b": "computeIndexAffStr",
+  "blocks_a": 11,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfSplitColumn",
+  "b": "qrfRenderValue",
+  "blocks_a": 56,
+  "blocks_b": 82,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "DbEvalNextCmd",
+  "b": "tclSqlFunc",
+  "blocks_a": 36,
+  "blocks_b": 50,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfEncodeText",
+  "b": "DbMain",
+  "blocks_a": 92,
+  "blocks_b": 63,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "dbPrepareAndBind",
+  "b": "delDatabaseRef",
+  "blocks_a": 59,
+  "blocks_b": 43,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "qrfExplain",
+  "b": "qrfWrapLine",
+  "blocks_a": 70,
+  "blocks_b": 52,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/296321010_tclsqlite-ex.c.bc",
+  "a": "dbQrf",
+  "b": "qrfTitleLimit",
+  "blocks_a": 121,
+  "blocks_b": 32,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3FinishTrigger",
+  "b": "sqlite3ColumnsFromExprList",
+  "blocks_a": 79,
+  "blocks_b": 106,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "convertToWithoutRowidTable",
+  "b": "sqlite3BtreeTableMoveto",
+  "blocks_a": 132,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "instrFunc",
+  "b": "sqlite3VdbeMakeReady",
+  "blocks_a": 88,
+  "blocks_b": 33,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3GetCollSeq",
+  "b": "resolveOrderGroupBy",
+  "blocks_a": 78,
+  "blocks_b": 44,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "incrVacuumStep",
+  "b": "accessPayload",
+  "blocks_a": 44,
+  "blocks_b": 83,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "columnName",
+  "b": "whereLoopAddVirtual",
+  "blocks_a": 31,
+  "blocks_b": 127,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3VdbeMemCast",
+  "b": "codeDistinct",
+  "blocks_a": 62,
+  "blocks_b": 39,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "codeDeferredSeek",
+  "b": "sqlite3BtreeCommitPhaseOne",
+  "blocks_a": 31,
+  "blocks_b": 56,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3VtabCreateModule",
+  "b": "pushOntoSorter",
+  "blocks_a": 31,
+  "blocks_b": 95,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "unixShmMap",
+  "b": "filterPullDown",
+  "blocks_a": 79,
+  "blocks_b": 34,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "jsonTranslateBlobToText",
+  "b": "jsonAppendSqlValue",
+  "blocks_a": 166,
+  "blocks_b": 63,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3WindowDup",
+  "b": "windowAggFinal",
+  "blocks_a": 33,
+  "blocks_b": 48,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3DeleteFrom",
+  "b": "jsonErrorFunc",
+  "blocks_a": 156,
+  "blocks_b": 64,
+  "bucket": "large"
+ },
+ {
+  "pkg": "sqlite",
+  "file": "sqlite/3050723159_sqlite3.c.bc",
+  "a": "sqlite3InitOne",
+  "b": "sqlite3CreateIndex",
+  "blocks_a": 132,
+  "blocks_b": 232,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/116008037_print-ptp.c.bc",
+  "a": "ptp_print_timestamp_identity",
+  "b": "ptp_print_timestamp",
+  "blocks_a": 9,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1446472318_print-lldp.c.bc",
+  "a": "lldp_extract_latlon",
+  "b": "lldp_network_addr_print",
+  "blocks_a": 5,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_error_print",
+  "b": "of10_switch_config_msg_print",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_packet_data_print",
+  "b": "of10_vendor_data_print",
+  "blocks_a": 6,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_desc_stats_reply_print",
+  "b": "of10_queue_get_config_request_print",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_sig_print",
+  "b": "ike_show_somedata",
+  "blocks_a": 7,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_vid_print",
+  "b": "ikev1_ke_print",
+  "blocks_a": 7,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2167683280_print-cdp.c.bc",
+  "a": "cdp_print_ata186",
+  "b": "cdp_print_phys_loc",
+  "blocks_a": 10,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2236649391_print-hncp.c.bc",
+  "a": "format_ip6addr",
+  "b": "format_256",
+  "blocks_a": 8,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2515214400_print-dccp.c.bc",
+  "a": "dccp_print_ack_no",
+  "b": "dccp_seqno",
+  "blocks_a": 10,
+  "blocks_b": 10,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2515214400_print-dccp.c.bc",
+  "a": "dccp6_cksum",
+  "b": "dccp_cksum",
+  "blocks_a": 7,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "kauth_reply_print",
+  "b": "bos_reply_print",
+  "blocks_a": 10,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2671828421_print-nfs.c.bc",
+  "a": "parsefn",
+  "b": "parsestatus",
+  "blocks_a": 9,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2671828421_print-nfs.c.bc",
+  "a": "parsewccres",
+  "b": "parseattrstat",
+  "blocks_a": 7,
+  "blocks_b": 8,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2671828421_print-nfs.c.bc",
+  "a": "parse_post_op_attr",
+  "b": "parsediropres",
+  "blocks_a": 8,
+  "blocks_b": 9,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2689612199_print-isoclns.c.bc",
+  "a": "osi_print_cksum",
+  "b": "isis_print_mtid",
+  "blocks_a": 9,
+  "blocks_b": 7,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/311810898_print-esp.c.bc",
+  "a": "espprint_decode_authalgo",
+  "b": "esp_print_addsa",
+  "blocks_a": 6,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/3225540360_print-openflow-1.3.c.bc",
+  "a": "of13_error_print",
+  "b": "of13_queue_get_config_request_print",
+  "blocks_a": 8,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/3225540360_print-openflow-1.3.c.bc",
+  "a": "of13_switch_config_msg_print",
+  "b": "of13_experimenter_message_print",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/3225540360_print-openflow-1.3.c.bc",
+  "a": "of13_table_mod_print",
+  "b": "of13_role_msg_print",
+  "blocks_a": 5,
+  "blocks_b": 5,
+  "bucket": "small"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1034740656_print-resp.c.bc",
+  "a": "resp_get_length",
+  "b": "resp_print_string_error_integer",
+  "blocks_a": 24,
+  "blocks_b": 14,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1114664601_util-print.c.bc",
+  "a": "print_txt_line",
+  "b": "ts_date_hmsfrac_print",
+  "blocks_a": 18,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1129089471_print-snmp.c.bc",
+  "a": "trappdu_print",
+  "b": "asn1_print_string",
+  "blocks_a": 27,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1129089471_print-snmp.c.bc",
+  "a": "usm_print",
+  "b": "scopedpdu_print",
+  "blocks_a": 29,
+  "blocks_b": 19,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1240245730_print-atalk.c.bc",
+  "a": "ataddr_string",
+  "b": "print_cstring",
+  "blocks_a": 15,
+  "blocks_b": 13,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1446472318_print-lldp.c.bc",
+  "a": "print_tc_bandwidth_table",
+  "b": "print_tsa_assignment_table",
+  "blocks_a": 17,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1684166640_print-aoe.c.bc",
+  "a": "aoev1_issue_print",
+  "b": "aoev1_query_print",
+  "blocks_a": 28,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1684166640_print-aoe.c.bc",
+  "a": "aoev1_reserve_print",
+  "b": "aoev1_mac_print",
+  "blocks_a": 14,
+  "blocks_b": 17,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_packet_out_print",
+  "b": "of10_aggregate_stats_reply_print",
+  "blocks_a": 11,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_port_mod_print",
+  "b": "of10_stats_reply_print",
+  "blocks_a": 19,
+  "blocks_b": 12,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_features_reply_print",
+  "b": "of10_table_stats_reply_print",
+  "blocks_a": 21,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_flow_mod_print",
+  "b": "of10_bsn_actions_print",
+  "blocks_a": 29,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_packet_in_print",
+  "b": "of10_flow_removed_print",
+  "blocks_a": 11,
+  "blocks_b": 21,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1788535036_print-icmp6.c.bc",
+  "a": "get_upperlayer",
+  "b": "rpl_printopts",
+  "blocks_a": 21,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev2_auth_print",
+  "b": "ikev1_sub_print",
+  "blocks_a": 30,
+  "blocks_b": 30,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "cookie_sidecheck",
+  "b": "ikev1_attr_print",
+  "blocks_a": 13,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_cr_print",
+  "b": "ikev2_ke_print",
+  "blocks_a": 12,
+  "blocks_b": 22,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_cert_print",
+  "b": "ikev2_vid_print",
+  "blocks_a": 12,
+  "blocks_b": 24,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_sa_print",
+  "b": "ikev2_nonce_print",
+  "blocks_a": 21,
+  "blocks_b": 20,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_nonce_print",
+  "b": "ikev2_gen_print",
+  "blocks_a": 16,
+  "blocks_b": 15,
+  "bucket": "medium"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1129089471_print-snmp.c.bc",
+  "a": "asn1_parse",
+  "b": "asn1_print",
+  "blocks_a": 77,
+  "blocks_b": 62,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_flow_stats_reply_print",
+  "b": "of10_match_print",
+  "blocks_a": 32,
+  "blocks_b": 57,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_phy_port_print",
+  "b": "of10_bsn_message_print",
+  "blocks_a": 31,
+  "blocks_b": 47,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_stats_request_print",
+  "b": "of10_queue_get_config_reply_print",
+  "blocks_a": 31,
+  "blocks_b": 56,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1768849920_print-openflow-1.0.c.bc",
+  "a": "of10_actions_print",
+  "b": "of10_port_stats_reply_print",
+  "blocks_a": 75,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/1788535036_print-icmp6.c.bc",
+  "a": "mldv2_query_print",
+  "b": "icmp6_opt_print",
+  "blocks_a": 36,
+  "blocks_b": 86,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_id_print",
+  "b": "ikev2_ID_print",
+  "blocks_a": 95,
+  "blocks_b": 35,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev2_sub_print",
+  "b": "ikev2_n_print",
+  "blocks_a": 45,
+  "blocks_b": 63,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_n_print",
+  "b": "ikev1_t_print",
+  "blocks_a": 73,
+  "blocks_b": 37,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2139321325_print-isakmp.c.bc",
+  "a": "ikev1_attrmap_print",
+  "b": "ikev2_sa_print",
+  "blocks_a": 32,
+  "blocks_b": 105,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2202069490_print-802_11.c.bc",
+  "a": "mgmt_body_print",
+  "b": "ctrl_body_print",
+  "blocks_a": 176,
+  "blocks_b": 47,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2202069490_print-802_11.c.bc",
+  "a": "ieee802_11_print",
+  "b": "parse_elements",
+  "blocks_a": 163,
+  "blocks_b": 57,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "vol_reply_print",
+  "b": "vldb_reply_print",
+  "blocks_a": 89,
+  "blocks_b": 164,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "ubik_print",
+  "b": "cb_print",
+  "blocks_a": 92,
+  "blocks_b": 50,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "fs_reply_print",
+  "b": "vldb_print",
+  "blocks_a": 32,
+  "blocks_b": 55,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "prot_reply_print",
+  "b": "bos_print",
+  "blocks_a": 49,
+  "blocks_b": 48,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2535924557_print-rx.c.bc",
+  "a": "prot_print",
+  "b": "vol_print",
+  "blocks_a": 84,
+  "blocks_b": 158,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2654178895_print-udp.c.bc",
+  "a": "udpipaddr_print",
+  "b": "rtcp_print",
+  "blocks_a": 36,
+  "blocks_b": 64,
+  "bucket": "large"
+ },
+ {
+  "pkg": "tcpdump",
+  "file": "tcpdump/2671828421_print-nfs.c.bc",
+  "a": "parse_sattr3",
+  "b": "parsefattr",
+  "blocks_a": 41,
+  "blocks_b": 67,
+  "bucket": "large"
+ }
+]

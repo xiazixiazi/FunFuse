@@ -1,0 +1,9 @@
+method,configuration,text_cer,runtime_ratio,bindiff_pct,c_b,c_t
+FunFuse,Function Fusion,1.213,1.037,35.0,0.328,0.057
+OLLVM,FLA,1.795,5.451,36.1,1.245,6.966
+OLLVM,BCF,1.447,1.057,70.2,1.499,0.190
+OLLVM,FLA+BCF+SUB,2.398,6.544,30.9,2.022,8.023
+Tigress,Opaque,1.495,1.026,79.2,2.380,0.125
+OLLVM,SUB,1.052,1.026,97.9,2.432,1.232
+Tigress,Flatten,2.288,1.262,60.2,3.236,0.658
+Tigress,Flatten+Opaque,2.489,1.304,57.9,3.537,0.722

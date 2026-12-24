@@ -1,0 +1,3 @@
+pkg,variant,obj_relpath,base_text,obf_text,ratio,canonical,identical_base_obf
+sqlite,ollvm,sqlite-src-3530400/shell.o,492907,1189158,2.41254,1,0
+sqlite,ollvm,sqlite-src-3530400/sqlite3.o,2357973,2357973,1.0,1,1

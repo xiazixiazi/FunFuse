@@ -1,0 +1,25 @@
+{
+  "architecture": "ORCAS DESG GGNN + multi-head softmax pooling",
+  "embedding_dim": 128,
+  "layers": 4,
+  "heads": 4,
+  "margin": 0.5,
+  "best_epoch": 28,
+  "val": {
+    "cos": 0.6703815261522929,
+    "mrr32": 0.873466968536377,
+    "r1_32": 0.8236111104488373
+  },
+  "test": {
+    "cos": 0.6842106779416403,
+    "mrr32": 0.8253095944722494,
+    "r1_32": 0.7431006530920664
+  },
+  "edge_types": [
+    "data",
+    "effect",
+    "contain",
+    "dominate",
+    "post-dominate"
+  ]
+}
